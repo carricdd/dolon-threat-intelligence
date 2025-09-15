@@ -1,0 +1,79 @@
+name: Dolon CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x]
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v3
+      with:
+        node-version: ${{ matrix.node-version }}
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Run linting
+      run: npm run lint
+
+    - name: Run tests
+      run: npm test
+
+    - name: Test IoC collection
+      run: timeout 30s npm run collect-iocs || true
+
+    - name: Test IoC export formats
+      run: |
+        npm run export-iocs json
+        npm run export-iocs csv
+        npm run export-iocs stix
+
+  security:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Run security audit
+      run: npm audit --audit-level moderate
+
+    - name: Check for secrets
+      uses: trufflesecurity/trufflehog@main
+      with:
+        path: ./
+        base: main
+        head: HEAD
+
+  documentation:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Validate documentation
+      run: |
+        # Check that key documentation exists
+        test -f README.md
+        test -f docs/prd.md
+        test -f docs/IOC-HUNTING-GUIDE.md
+        test -f CLAUDE.md
+        
+        # Validate markdown format
+        npm install -g markdownlint-cli
+        markdownlint README.md docs/ CLAUDE.md

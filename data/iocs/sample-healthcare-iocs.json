@@ -1,0 +1,64 @@
+{
+  "lockbit-ip-001": {
+    "type": "ip",
+    "value": "185.220.101.32",
+    "category": "c2_server", 
+    "metadata": {
+      "malware_family": "LockBit",
+      "confidence": "high",
+      "sources": ["abuse.ch"],
+      "first_seen": "2024-08-25T00:00:00.000Z",
+      "last_seen": "2024-08-28T00:00:00.000Z",
+      "associated_campaigns": ["LockBit Healthcare Campaign Aug 2024"]
+    }
+  },
+  "lockbit-hash-001": {
+    "type": "hash",
+    "value": "a4d8b2c3e5f7g9h1i3j5k7l9m1n3o5p7q9r1s3t5u7v9w1x3y5z7a9b1c3d5e7f9",
+    "category": "sha256",
+    "metadata": {
+      "malware_family": "LockBit",
+      "confidence": "high", 
+      "sources": ["malware_bazaar"],
+      "file_name": "lockbit.exe",
+      "first_seen": "2024-08-27T00:00:00.000Z"
+    }
+  },
+  "alphv-domain-001": {
+    "type": "domain", 
+    "value": "securelogon-health.com",
+    "category": "phishing_domain",
+    "metadata": {
+      "malware_family": "ALPHV",
+      "confidence": "high",
+      "sources": ["urlhaus"],
+      "threat": "phishing",
+      "targeting": ["healthcare"],
+      "first_seen": "2024-08-24T00:00:00.000Z"
+    }
+  },
+  "play-ip-001": {
+    "type": "ip",
+    "value": "194.147.85.161",
+    "category": "c2_server",
+    "metadata": {
+      "malware_family": "Play",
+      "confidence": "high",
+      "sources": ["feodo_tracker"],
+      "first_seen": "2024-08-28T00:00:00.000Z",
+      "associated_campaigns": ["Play Hospital Targeting"]
+    }
+  },
+  "healthcare-phishing-url": {
+    "type": "url",
+    "value": "https://medical-portal-update.net/login",
+    "category": "phishing_url",
+    "metadata": {
+      "targeting": ["healthcare"],
+      "confidence": "medium",
+      "sources": ["urlhaus"],
+      "threat": "credential_theft",
+      "first_seen": "2024-08-29T00:00:00.000Z"
+    }
+  }
+}

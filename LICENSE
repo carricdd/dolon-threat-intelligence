@@ -1,0 +1,53 @@
+MIT License
+
+Copyright (c) 2025 Dolon Threat Intelligence Platform
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Third-Party Components
+
+This software uses the following open source components:
+
+- axios: MIT License
+- cheerio: MIT License  
+- csv-parser: MIT License
+- express: MIT License
+- winston: MIT License
+- json2csv: MIT License
+- marked: MIT License
+- node-cron: ISC License
+
+## Data Sources
+
+This software collects data from various threat intelligence sources. Users are 
+responsible for complying with the terms of service of each data source. The 
+software includes integrations for:
+
+- Abuse.ch feeds (CC0 Public Domain)
+- CISA/FBI public advisories (Public Domain)
+- Community threat intelligence feeds (Various licenses)
+
+Please review the terms of service for each data source before use.
+
+## Disclaimer
+
+This software is provided for defensive cybersecurity purposes only. Users are 
+responsible for ensuring compliance with all applicable laws and regulations 
+in their jurisdiction. The authors are not responsible for any misuse of this 
+software or data collected through its use.

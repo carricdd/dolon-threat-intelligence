@@ -1,0 +1,147 @@
+
+# Dolon Advanced Threat Intelligence Platform - Git Ignore
+
+# Environment and Configuration Files
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# API Keys and Sensitive Data (CRITICAL - NEVER COMMIT)
+API-KEYS-SECURE.md
+API-KEYS.md
+*-key.txt
+*-keys.txt
+*-key
+my-keys.txt
+vt-key.txt
+shodan-key.txt
+hybrid-key.txt
+greynoise-key.txt
+abuseipdb-key.txt
+api-keys.*
+*.apikey
+
+# Database and Secrets
+database.json
+secrets.json
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Node.js Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime and Build Files
+.next/
+dist/
+build/
+*.tsbuildinfo
+.nuxt
+.vuepress/dist
+.serverless/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS Generated Files
+*.log
+*.pid
+*.seed
+*.pid.lock
+.nyc_output
+coverage/
+.coverage
+*.lcov
+
+# Output Directories (contains collected intelligence)
+output/
+logs/
+temp/
+tmp/
+
+# Intelligence Reports and Collected Data
+output/intelligence-reports/
+output/advanced-threat-reports/
+output/scheduler-logs/
+data/processed/
+data/analytics/
+data/exports/
+
+# Cache and Runtime Files
+.cache/
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+
+# Testing
+.jest/
+coverage/
+*.test.js.snap
+
+# Miscellaneous
+*.orig
+.tern-port
+
+# Local development files
+local/
+development/
+sandbox/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Intelligence data that should not be committed
+intelligence-cache/
+victim-data/
+threat-actor-profiles/
+collected-data/
+
+# Temporary intelligence files
+*.intel
+*.threat
+*.victim
+
+# Local configuration overrides
+config.local.*
+settings.local.*
+
+# Development frameworks and tools (automatically exclude if recreated)
+.claude/
+.bmad-core/
+.hive-mind/
+.swarm/
+memory/
+coordination/
+
+# Claude Flow generated files
+.mcp.json
+claude-flow.config.json
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+claude-flow
+claude-flow.bat
+claude-flow.ps1
+hive-mind-prompt-*.txt

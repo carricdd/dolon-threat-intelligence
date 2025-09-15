@@ -1,0 +1,62 @@
+{
+  "healthcare-victim-001": {
+    "companyName": "Regional Medical Center",
+    "threatGroup": "LockBit",
+    "discoveredDate": "2024-08-27T00:00:00.000Z",
+    "publishedDate": "2024-08-28T00:00:00.000Z",
+    "industry": "healthcare",
+    "location": "USA",
+    "estimatedSize": "medium",
+    "source": "ransomware.live",
+    "status": "active",
+    "description": "Regional medical center with multiple locations affected by LockBit ransomware attack"
+  },
+  "healthcare-victim-002": {
+    "companyName": "Downtown Healthcare Group",
+    "threatGroup": "ALPHV/BlackCat",
+    "discoveredDate": "2024-08-25T00:00:00.000Z", 
+    "publishedDate": "2024-08-26T00:00:00.000Z",
+    "industry": "healthcare",
+    "location": "USA",
+    "estimatedSize": "large",
+    "source": "ransomware.live",
+    "status": "active",
+    "description": "Large healthcare group with patient data potentially compromised"
+  },
+  "healthcare-victim-003": {
+    "companyName": "City Hospital Network",
+    "threatGroup": "Play",
+    "discoveredDate": "2024-08-29T00:00:00.000Z",
+    "publishedDate": "2024-08-30T00:00:00.000Z", 
+    "industry": "healthcare",
+    "location": "USA",
+    "estimatedSize": "large",
+    "source": "ransomware.live",
+    "status": "active",
+    "description": "Hospital network serving metropolitan area hit by Play ransomware"
+  },
+  "healthcare-victim-004": {
+    "companyName": "Midwest Dental Partners", 
+    "threatGroup": "Rhysida",
+    "discoveredDate": "2024-08-31T00:00:00.000Z",
+    "publishedDate": "2024-09-01T00:00:00.000Z",
+    "industry": "healthcare", 
+    "location": "USA",
+    "estimatedSize": "medium",
+    "source": "ransomware.live",
+    "status": "active",
+    "description": "Dental practice network with patient records at risk"
+  },
+  "healthcare-victim-005": {
+    "companyName": "Community Health Services",
+    "threatGroup": "BianLian", 
+    "discoveredDate": "2024-08-26T00:00:00.000Z",
+    "publishedDate": "2024-08-27T00:00:00.000Z",
+    "industry": "healthcare",
+    "location": "USA", 
+    "estimatedSize": "medium",
+    "source": "ransomware.live",
+    "status": "active",
+    "description": "Community health services provider affected by data exfiltration"
+  }
+}

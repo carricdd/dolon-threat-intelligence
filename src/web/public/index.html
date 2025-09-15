@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolon Threat Intelligence Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .header h1 {
+            color: #ecf0f1;
+            font-size: 1.8rem;
+            font-weight: 300;
+        }
+
+        .header .subtitle {
+            color: #bdc3c7;
+            font-size: 0.9rem;
+            margin-top: 0.25rem;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            height: calc(100vh - 80px);
+        }
+
+        .sidebar {
+            background: #2c2c2c;
+            padding: 1.5rem;
+            border-right: 1px solid #404040;
+            overflow-y: auto;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-rows: 120px 1fr;
+            height: 100%;
+        }
+
+        .stats-bar {
+            background: #333;
+            padding: 1rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            border-bottom: 1px solid #404040;
+        }
+
+        .stat-card {
+            background: #404040;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #bdc3c7;
+            text-transform: uppercase;
+        }
+
+        #map {
+            height: 100%;
+            width: 100%;
+        }
+
+        .filter-section {
+            margin-bottom: 2rem;
+        }
+
+        .filter-section h3 {
+            color: #ecf0f1;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 0.5rem;
+        }
+
+        .filter-group {
+            margin-bottom: 1rem;
+        }
+
+        .filter-group label {
+            display: block;
+            color: #bdc3c7;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+        }
+
+        select, input[type="text"], input[type="date"] {
+            width: 100%;
+            padding: 0.5rem;
+            background: #404040;
+            border: 1px solid #555;
+            color: #e0e0e0;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        .recent-incidents {
+            margin-top: 2rem;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .incident-item {
+            background: #404040;
+            padding: 0.75rem;
+            margin-bottom: 0.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #e74c3c;
+            font-size: 0.8rem;
+        }
+
+        .incident-company {
+            font-weight: bold;
+            color: #ecf0f1;
+        }
+
+        .incident-details {
+            color: #bdc3c7;
+            margin-top: 0.25rem;
+        }
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            font-size: 1.2rem;
+            color: #bdc3c7;
+        }
+
+        .severity-critical { color: #e74c3c; }
+        .severity-high { color: #f39c12; }
+        .severity-medium { color: #f1c40f; }
+        .severity-low { color: #27ae60; }
+
+        /* Map marker styles */
+        .leaflet-popup-content {
+            color: #333 !important;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            background: #404040;
+            border: 1px solid #555;
+            color: #e0e0e0;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .search-box::placeholder {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><i class="fas fa-shield-alt"></i> Dolon Threat Intelligence</h1>
+        <div class="subtitle">Global Cyber Incident Monitoring & Analysis Platform</div>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <input type="text" id="searchBox" class="search-box" placeholder="Search incidents...">
+            
+            <div class="filter-section">
+                <h3><i class="fas fa-filter"></i> Filters</h3>
+                
+                <div class="filter-group">
+                    <label for="industryFilter">Industry</label>
+                    <select id="industryFilter">
+                        <option value="">All Industries</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="countryFilter">Country</label>
+                    <select id="countryFilter">
+                        <option value="">All Countries</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="threatGroupFilter">Threat Group</label>
+                    <select id="threatGroupFilter">
+                        <option value="">All Threat Groups</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="startDate">Start Date</label>
+                    <input type="date" id="startDate">
+                </div>
+
+                <div class="filter-group">
+                    <label for="endDate">End Date</label>
+                    <input type="date" id="endDate">
+                </div>
+            </div>
+
+            <div class="recent-incidents" id="recentIncidents">
+                <h3><i class="fas fa-exclamation-triangle"></i> Recent Incidents</h3>
+                <div class="loading">Loading incidents...</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="stats-bar" id="statsBar">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalVictims">-</div>
+                    <div class="stat-label">Total Victims</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalIocs">-</div>
+                    <div class="stat-label">Active IoCs</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="threatGroups">-</div>
+                    <div class="stat-label">Threat Groups</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="lastUpdated">-</div>
+                    <div class="stat-label">Last Updated</div>
+                </div>
+            </div>
+
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

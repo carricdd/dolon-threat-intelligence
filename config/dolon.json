@@ -1,0 +1,49 @@
+{
+  "ingestion": {
+    "resourcesDir": "resources",
+    "supportedFormats": [
+      "md",
+      "json",
+      "csv"
+    ],
+    "scanInterval": 3600000
+  },
+  "discovery": {
+    "enabled": true,
+    "sources": [
+      "https://feeds.feedburner.com/eset/blog",
+      "https://www.us-cert.gov/ncas/current-activity.xml"
+    ],
+    "scanInterval": 7200000
+  },
+  "analytics": {
+    "categories": [
+      "breaches",
+      "actors",
+      "campaigns",
+      "iocs",
+      "ttps",
+      "trends"
+    ],
+    "riskScoring": true,
+    "aiAnalysis": true
+  },
+  "reporting": {
+    "outputDir": "output/reports",
+    "formats": [
+      "md",
+      "json",
+      "csv"
+    ],
+    "tiers": [
+      "global",
+      "industry",
+      "company"
+    ]
+  },
+  "logging": {
+    "level": "info",
+    "maxFiles": 10,
+    "maxSize": "10m"
+  }
+}

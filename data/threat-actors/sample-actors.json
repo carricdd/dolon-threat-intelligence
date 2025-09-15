@@ -1,0 +1,68 @@
+{
+  "lockbit": {
+    "name": "LockBit",
+    "aliases": ["LockBit 3.0", "LockBit Black"],
+    "firstSeen": "2019-09-01T00:00:00.000Z",
+    "lastActivity": "2024-08-28T00:00:00.000Z",
+    "targetIndustries": ["healthcare", "manufacturing", "financial", "government"],
+    "targetCountries": ["USA", "UK", "Germany", "France", "Canada"],
+    "ttps": ["T1486", "T1083", "T1082", "T1057", "T1012"],
+    "victims": [
+      {
+        "companyName": "Regional Medical Center",
+        "discoveredDate": "2024-08-27T00:00:00.000Z",
+        "industry": "healthcare",
+        "location": "USA"
+      }
+    ],
+    "infrastructure": {
+      "leakSites": ["lockbitapt2d73krlbewgv27tquljgxr33xbwwsp6rkyieto7u4ncead.onion"],
+      "paymentMethods": ["Bitcoin", "Monero"],
+      "contactMethods": ["TOX", "Encrypted email"]
+    }
+  },
+  "alphv": {
+    "name": "ALPHV/BlackCat",
+    "aliases": ["BlackCat", "Noberus"],
+    "firstSeen": "2021-11-01T00:00:00.000Z", 
+    "lastActivity": "2024-08-26T00:00:00.000Z",
+    "targetIndustries": ["healthcare", "energy", "manufacturing"],
+    "targetCountries": ["USA", "Europe", "Australia"],
+    "ttps": ["T1486", "T1490", "T1070.004", "T1055"],
+    "victims": [
+      {
+        "companyName": "Downtown Healthcare Group",
+        "discoveredDate": "2024-08-25T00:00:00.000Z",
+        "industry": "healthcare", 
+        "location": "USA"
+      }
+    ],
+    "infrastructure": {
+      "leakSites": ["alphvmmm27o3abo3r2mlmjrpdmzle3rykajqc5xsj7ebjvms3igkhead.onion"],
+      "paymentMethods": ["Bitcoin"],
+      "contactMethods": ["TOX"]
+    }
+  },
+  "play": {
+    "name": "Play",
+    "aliases": ["PlayCrypt"],
+    "firstSeen": "2022-06-01T00:00:00.000Z",
+    "lastActivity": "2024-08-30T00:00:00.000Z", 
+    "targetIndustries": ["healthcare", "education", "government"],
+    "targetCountries": ["USA", "Canada", "UK"],
+    "ttps": ["T1486", "T1083", "T1057"],
+    "victims": [
+      {
+        "companyName": "City Hospital Network",
+        "discoveredDate": "2024-08-29T00:00:00.000Z",
+        "industry": "healthcare",
+        "location": "USA"
+      }
+    ],
+    "infrastructure": {
+      "leakSites": ["playalert[.]org"],
+      "paymentMethods": ["Bitcoin"],
+      "contactMethods": ["Encrypted email"]
+    }
+  }
+}

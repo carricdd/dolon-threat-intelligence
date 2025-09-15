@@ -1,0 +1,1118 @@
+{
+  "https://krebsonsecurity.com/feed/": {
+    "url": "https://krebsonsecurity.com/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.011Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/comments/feed/": {
+    "url": "https://krebsonsecurity.com/comments/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.011Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/2025/09/the-ongoing-fallout-from-a-breach-at-ai-chatbot-maker-salesloft/": {
+    "url": "https://krebsonsecurity.com/2025/09/the-ongoing-fallout-from-a-breach-at-ai-chatbot-maker-salesloft/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.012Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/2025/08/dslroot-proxies-and-the-threat-of-legal-botnets/": {
+    "url": "https://krebsonsecurity.com/2025/08/dslroot-proxies-and-the-threat-of-legal-botnets/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.012Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/category/sim-swapping/": {
+    "url": "https://krebsonsecurity.com/category/sim-swapping/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.012Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/2025/05/krebsonsecurity-hit-with-near-record-6-3-tbps-ddos/": {
+    "url": "https://krebsonsecurity.com/2025/05/krebsonsecurity-hit-with-near-record-6-3-tbps-ddos/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.012Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/tag/exploit-in/": {
+    "url": "https://krebsonsecurity.com/tag/exploit-in/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.013Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/category/ashley-madison-breach/": {
+    "url": "https://krebsonsecurity.com/category/ashley-madison-breach/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.013Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/category/data-breaches/": {
+    "url": "https://krebsonsecurity.com/category/data-breaches/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.013Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://krebsonsecurity.com/category/ransomware/": {
+    "url": "https://krebsonsecurity.com/category/ransomware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:18.013Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/feed/": {
+    "url": "https://www.bleepingcomputer.com/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.007Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/palo-alto-networks-data-breach-exposes-customer-info-support-cases/": {
+    "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-data-breach-exposes-customer-info-support-cases/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/brokewell-android-malware-delivered-through-fake-tradingview-ads/": {
+    "url": "https://www.bleepingcomputer.com/news/security/brokewell-android-malware-delivered-through-fake-tradingview-ads/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/amazon-disrupts-russian-apt29-hackers-targeting-microsoft-365/": {
+    "url": "https://www.bleepingcomputer.com/news/security/amazon-disrupts-russian-apt29-hackers-targeting-microsoft-365/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/jaguar-land-rover-says-cyberattack-severely-disrupted-production/": {
+    "url": "https://www.bleepingcomputer.com/news/security/jaguar-land-rover-says-cyberattack-severely-disrupted-production/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/pennsylvania-ag-office-says-ransomware-attack-behind-recent-outage/": {
+    "url": "https://www.bleepingcomputer.com/news/security/pennsylvania-ag-office-says-ransomware-attack-behind-recent-outage/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/tutorials/how-to-remove-a-trojan-virus-worm-or-malware/": {
+    "url": "https://www.bleepingcomputer.com/tutorials/how-to-remove-a-trojan-virus-worm-or-malware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/#ransomware": {
+    "url": "https://www.bleepingcomputer.com/#ransomware",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/virus-removal/remove-vundo-virtumonde": {
+    "url": "https://www.bleepingcomputer.com/virus-removal/remove-vundo-virtumonde",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/virus-removal/locky-ransomware-information-help": {
+    "url": "https://www.bleepingcomputer.com/virus-removal/locky-ransomware-information-help",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/virus-removal/cryptolocker-ransomware-information": {
+    "url": "https://www.bleepingcomputer.com/virus-removal/cryptolocker-ransomware-information",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/virus-removal/cryptodefense-ransomware-information": {
+    "url": "https://www.bleepingcomputer.com/virus-removal/cryptodefense-ransomware-information",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://pushsecurity.com/resources/phishing-evolution?utm_campaign=18916228-FY25Q3_Phishing-evolution-whitepaper&utm_source=bleepingcomputer&utm_content=whitepaper": {
+    "url": "https://pushsecurity.com/resources/phishing-evolution?utm_campaign=18916228-FY25Q3_Phishing-evolution-whitepaper&utm_source=bleepingcomputer&utm_content=whitepaper",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/zscaler-data-breach-exposes-customer-info-after-salesloft-drift-compromise/": {
+    "url": "https://www.bleepingcomputer.com/news/security/zscaler-data-breach-exposes-customer-info-after-salesloft-drift-compromise/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/whatsapp-patches-vulnerability-exploited-in-zero-day-attacks/": {
+    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-patches-vulnerability-exploited-in-zero-day-attacks/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.intruder.io/use-cases/asset-discovery?utm_source=bleepingcomputer&utm_medium=p_referral&utm_campaign=global%7Cfixed%7Cshadowit_26_08_25": {
+    "url": "https://www.intruder.io/use-cases/asset-discovery?utm_source=bleepingcomputer&utm_medium=p_referral&utm_campaign=global%7Cfixed%7Cshadowit_26_08_25",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://wazuh.com/?utm_source=bleepingcomputer.com&utm_medium=referral&utm_campaign=wazuh_bleepingcomputer": {
+    "url": "https://wazuh.com/?utm_source=bleepingcomputer.com&utm_medium=referral&utm_campaign=wazuh_bleepingcomputer",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.008Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/feed/": {
+    "url": "https://thecyberexpress.com/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.604Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/comments/feed/": {
+    "url": "https://thecyberexpress.com/comments/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.604Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/web-stories/feed/": {
+    "url": "https://thecyberexpress.com/web-stories/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.604Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/the-cyber-express-by-cyble-vulnerability-disclosure-policy/": {
+    "url": "https://thecyberexpress.com/the-cyber-express-by-cyble-vulnerability-disclosure-policy/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/firewall-daily/data-breaches-news/": {
+    "url": "https://thecyberexpress.com/firewall-daily/data-breaches-news/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/firewall-daily/ransomware-news/": {
+    "url": "https://thecyberexpress.com/firewall-daily/ransomware-news/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/decoding-cve-2025-0165-flaw/": {
+    "url": "https://thecyberexpress.com/decoding-cve-2025-0165-flaw/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/noem-fires-fema-it-team-over-dhs-cybersecurity/": {
+    "url": "https://thecyberexpress.com/noem-fires-fema-it-team-over-dhs-cybersecurity/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/rosneft-cyberattack-german-hacker-faces-trial/": {
+    "url": "https://thecyberexpress.com/rosneft-cyberattack-german-hacker-faces-trial/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/sikkahbot-malware-campaign/": {
+    "url": "https://thecyberexpress.com/sikkahbot-malware-campaign/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/cyberattack-on-nevada/": {
+    "url": "https://thecyberexpress.com/cyberattack-on-nevada/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/enisa-and-commission/": {
+    "url": "https://thecyberexpress.com/enisa-and-commission/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/tag/blackbyte-ransomware/": {
+    "url": "https://thecyberexpress.com/tag/blackbyte-ransomware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/tag/ransomware/": {
+    "url": "https://thecyberexpress.com/tag/ransomware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/tag/lapsus-ransomware/": {
+    "url": "https://thecyberexpress.com/tag/lapsus-ransomware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/tag/apple-vulnerability/": {
+    "url": "https://thecyberexpress.com/tag/apple-vulnerability/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/civil-penalty-over-2022-optus-data-breach/": {
+    "url": "https://thecyberexpress.com/civil-penalty-over-2022-optus-data-breach/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/uae-cybersecurity-council-flags-privacy-risks/": {
+    "url": "https://thecyberexpress.com/uae-cybersecurity-council-flags-privacy-risks/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/australia-adopts-ot-cybersecurity-standards/": {
+    "url": "https://thecyberexpress.com/australia-adopts-ot-cybersecurity-standards/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/healthcare-cybersecurity-trends-of-2024/": {
+    "url": "https://thecyberexpress.com/healthcare-cybersecurity-trends-of-2024/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/cyble-introduces-support-package-in-australia/": {
+    "url": "https://thecyberexpress.com/cyble-introduces-support-package-in-australia/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/starlink-outage-incident-or-cyberattack/": {
+    "url": "https://thecyberexpress.com/starlink-outage-incident-or-cyberattack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/co-op-cyberattack-exposes-data-of-millions/": {
+    "url": "https://thecyberexpress.com/co-op-cyberattack-exposes-data-of-millions/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/australia-data-breaches-highest-this-decade/": {
+    "url": "https://thecyberexpress.com/australia-data-breaches-highest-this-decade/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.605Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/threat-library-management-strategies-for-ceos/": {
+    "url": "https://thecyberexpress.com/threat-library-management-strategies-for-ceos/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.606Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/best-ctf-platforms-cybersecurity-skills/": {
+    "url": "https://thecyberexpress.com/best-ctf-platforms-cybersecurity-skills/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.606Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://thecyberexpress.com/openai-cyberattack-unverified-claims/": {
+    "url": "https://thecyberexpress.com/openai-cyberattack-unverified-claims/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.606Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/feed/": {
+    "url": "https://cyberscoop.com/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.832Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/comments/feed/": {
+    "url": "https://cyberscoop.com/comments/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.832Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/news/threats/": {
+    "url": "https://cyberscoop.com/news/threats/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.834Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/ianis-antropenko-zeppelin-ransomware-russian-cybercrime/": {
+    "url": "https://cyberscoop.com/ianis-antropenko-zeppelin-ransomware-russian-cybercrime/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.834Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/salesloft-drift-compromise-scope-expands/": {
+    "url": "https://cyberscoop.com/salesloft-drift-compromise-scope-expands/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.834Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/cybersecurity-information-sharing-law-expiring-congress-renewal/": {
+    "url": "https://cyberscoop.com/cybersecurity-information-sharing-law-expiring-congress-renewal/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.834Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/video/why-blocking-cyber-threats-is-no-longer-enough/": {
+    "url": "https://cyberscoop.com/video/why-blocking-cyber-threats-is-no-longer-enough/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/radio/dave-dewalt-nightdragon-board-buy-in-cybersecurity/": {
+    "url": "https://cyberscoop.com/radio/dave-dewalt-nightdragon-board-buy-in-cybersecurity/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/radio/three-proactive-strategies-for-defending-against-insider-threats/": {
+    "url": "https://cyberscoop.com/radio/three-proactive-strategies-for-defending-against-insider-threats/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/storm-0501-ransomware-microsoft-threat-intelligence/": {
+    "url": "https://cyberscoop.com/storm-0501-ransomware-microsoft-threat-intelligence/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/citrix-netscaler-zero-day-exploited-august-2025/": {
+    "url": "https://cyberscoop.com/citrix-netscaler-zero-day-exploited-august-2025/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/salesforce-salesloft-drift-attack-spree-google/": {
+    "url": "https://cyberscoop.com/salesforce-salesloft-drift-attack-spree-google/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/prompt-lock-eset-ransomware-research-ai-powered-prompt-injection/": {
+    "url": "https://cyberscoop.com/prompt-lock-eset-ransomware-research-ai-powered-prompt-injection/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/dataio-ransomware-attack/": {
+    "url": "https://cyberscoop.com/dataio-ransomware-attack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/blistering-wyden-letter-seeks-review-of-federal-court-cybersecurity-citing-incompetence-negligence/": {
+    "url": "https://cyberscoop.com/blistering-wyden-letter-seeks-review-of-federal-court-cybersecurity-citing-incompetence-negligence/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://cyberscoop.com/apple-zero-day-ios-macos-ipados-august-2025/": {
+    "url": "https://cyberscoop.com/apple-zero-day-ios-macos-ipados-august-2025/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:19.835Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/feed/": {
+    "url": "https://www.securityweek.com/feed/",
+    "type": "rss",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.929Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/": {
+    "url": "https://www.securityweek.com/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.icscybersecurityconference.com/": {
+    "url": "https://www.icscybersecurityconference.com/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/malware-cyber-threats/": {
+    "url": "https://www.securityweek.com/category/malware-cyber-threats/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/data-breaches/": {
+    "url": "https://www.securityweek.com/category/data-breaches/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/ransomware/": {
+    "url": "https://www.securityweek.com/category/ransomware/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/threat-intelligence/": {
+    "url": "https://www.securityweek.com/category/threat-intelligence/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/incident-response/": {
+    "url": "https://www.securityweek.com/category/incident-response/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/ics-ot/": {
+    "url": "https://www.securityweek.com/category/ics-ot/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/category/cybersecurity-funding-news/cybersecurity-funding-reports/": {
+    "url": "https://www.securityweek.com/category/cybersecurity-funding-news/cybersecurity-funding-reports/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/cloudflare-blocks-record-11-5-tbps-ddos-attack/": {
+    "url": "https://www.securityweek.com/cloudflare-blocks-record-11-5-tbps-ddos-attack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/whatsapp-zero-day-exploited-in-attacks-targeting-apple-users/": {
+    "url": "https://www.securityweek.com/whatsapp-zero-day-exploited-in-attacks-targeting-apple-users/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/in-other-news-iranian-ships-hacked-verified-android-developers-ai-used-in-attacks/": {
+    "url": "https://www.securityweek.com/in-other-news-iranian-ships-hacked-verified-android-developers-ai-used-in-attacks/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/transunion-data-breach-impacts-4-4-million/": {
+    "url": "https://www.securityweek.com/transunion-data-breach-impacts-4-4-million/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/nevada-confirms-ransomware-attack-behind-statewide-service-disruptions/": {
+    "url": "https://www.securityweek.com/nevada-confirms-ransomware-attack-behind-statewide-service-disruptions/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/ransomware-group-exploits-hybrid-cloud-gaps-gains-full-azure-control-in-enterprise-attacks/": {
+    "url": "https://www.securityweek.com/ransomware-group-exploits-hybrid-cloud-gaps-gains-full-azure-control-in-enterprise-attacks/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/hackers-target-popular-nx-build-system-in-first-ai-weaponized-supply-chain-attack/": {
+    "url": "https://www.securityweek.com/hackers-target-popular-nx-build-system-in-first-ai-weaponized-supply-chain-attack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.930Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/promptlock-first-ai-powered-ransomware-emerges/": {
+    "url": "https://www.securityweek.com/promptlock-first-ai-powered-ransomware-emerges/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/organizations-warned-of-exploited-git-vulnerability/": {
+    "url": "https://www.securityweek.com/organizations-warned-of-exploited-git-vulnerability/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/help-desk-at-risk-scattered-spider-shines-light-on-overlook-threat-vector/": {
+    "url": "https://www.securityweek.com/help-desk-at-risk-scattered-spider-shines-light-on-overlook-threat-vector/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/cybersecurity-ma-roundup-44-deals-announced-in-july-2025/": {
+    "url": "https://www.securityweek.com/cybersecurity-ma-roundup-44-deals-announced-in-july-2025/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/cybersecurity-ma-roundup-41-deals-announced-in-june-2025/": {
+    "url": "https://www.securityweek.com/cybersecurity-ma-roundup-41-deals-announced-in-june-2025/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/cyber-insights-2025-quantum-and-the-threat-to-encryption/": {
+    "url": "https://www.securityweek.com/cyber-insights-2025-quantum-and-the-threat-to-encryption/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/cyber-insights-2025-cybersecurity-regulatory-mayhem/": {
+    "url": "https://www.securityweek.com/cyber-insights-2025-cybersecurity-regulatory-mayhem/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/citrix-patches-exploited-netscaler-zero-day/": {
+    "url": "https://www.securityweek.com/citrix-patches-exploited-netscaler-zero-day/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/nevada-state-offices-closed-following-disruptive-cyberattack/": {
+    "url": "https://www.securityweek.com/nevada-state-offices-closed-following-disruptive-cyberattack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/arch-linux-project-responding-to-week-long-ddos-attack/": {
+    "url": "https://www.securityweek.com/arch-linux-project-responding-to-week-long-ddos-attack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/webinar-today-ransomware-defense-that-meets-evolving-compliance-mandates/": {
+    "url": "https://www.securityweek.com/webinar-today-ransomware-defense-that-meets-evolving-compliance-mandates/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/watch-now-codeseccon-where-software-securitys-next-chapter-unfolds-virtual-event/": {
+    "url": "https://www.securityweek.com/watch-now-codeseccon-where-software-securitys-next-chapter-unfolds-virtual-event/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/codeseccon-is-today-where-software-securitys-next-chapter-unfolds-virtual-event/": {
+    "url": "https://www.securityweek.com/codeseccon-is-today-where-software-securitys-next-chapter-unfolds-virtual-event/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/codeseccon-2025-where-software-securitys-next-chapter-unfolds/": {
+    "url": "https://www.securityweek.com/codeseccon-2025-where-software-securitys-next-chapter-unfolds/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/docker-desktop-vulnerability-leads-to-host-compromise/": {
+    "url": "https://www.securityweek.com/docker-desktop-vulnerability-leads-to-host-compromise/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securitysummits.com/": {
+    "url": "https://www.securitysummits.com/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.securityweek.com/subscribe/": {
+    "url": "https://www.securityweek.com/subscribe/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:50:20.931Z",
+    "score": 0.5,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence": {
+    "url": "https://github.com/topics/threat-intelligence",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=python": {
+    "url": "https://github.com/topics/threat-intelligence?l=python",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=go": {
+    "url": "https://github.com/topics/threat-intelligence?l=go",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=javascript": {
+    "url": "https://github.com/topics/threat-intelligence?l=javascript",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=shell": {
+    "url": "https://github.com/topics/threat-intelligence?l=shell",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=html": {
+    "url": "https://github.com/topics/threat-intelligence?l=html",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=c%2B%2B": {
+    "url": "https://github.com/topics/threat-intelligence?l=c%2B%2B",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=jupyter+notebook": {
+    "url": "https://github.com/topics/threat-intelligence?l=jupyter+notebook",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=yara": {
+    "url": "https://github.com/topics/threat-intelligence?l=yara",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=typescript": {
+    "url": "https://github.com/topics/threat-intelligence?l=typescript",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/topics/threat-intelligence?l=powershell": {
+    "url": "https://github.com/topics/threat-intelligence?l=powershell",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/github/explore/tree/master/CONTRIBUTING.md?source=add-description-threat-intelligence": {
+    "url": "https://github.com/github/explore/tree/master/CONTRIBUTING.md?source=add-description-threat-intelligence",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.777Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/github/explore/tree/master/CONTRIBUTING.md?source=add-description-cybersecurity-feeds": {
+    "url": "https://github.com/github/explore/tree/master/CONTRIBUTING.md?source=add-description-cybersecurity-feeds",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:21.961Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/MISP/MISP/blob/2.4/app/files/feed-metadata/defaults.json": {
+    "url": "https://github.com/MISP/MISP/blob/2.4/app/files/feed-metadata/defaults.json",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:22.413Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/joshhighet/ransomwatch/blob/main/assets/groups-kv.json": {
+    "url": "https://github.com/joshhighet/ransomwatch/blob/main/assets/groups-kv.json",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:22.878Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/aptnotes/data/blob/master/APTnotes.csv": {
+    "url": "https://github.com/aptnotes/data/blob/master/APTnotes.csv",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:23.999Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://github.com/aptnotes/data/blob/master/APTnotes.json": {
+    "url": "https://github.com/aptnotes/data/blob/master/APTnotes.json",
+    "type": "threat-feed",
+    "source": "curated-list",
+    "discoveredAt": "2025-09-02T15:50:23.999Z",
+    "score": 0.9,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://twitter.com/threatintel": {
+    "url": "https://twitter.com/threatintel",
+    "type": "social-feed",
+    "source": "social-media",
+    "discoveredAt": "2025-09-02T15:50:25.377Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.reddit.com/r/cybersecurity/": {
+    "url": "https://www.reddit.com/r/cybersecurity/",
+    "type": "forum",
+    "source": "social-media",
+    "discoveredAt": "2025-09-02T15:50:25.377Z",
+    "score": 0.7,
+    "lastChecked": null,
+    "active": true
+  },
+  "https://www.bleepingcomputer.com/news/security/cloudflare-blocks-record-breaking-115-tbps-ddos-attack/": {
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-blocks-record-breaking-115-tbps-ddos-attack/",
+    "type": "article",
+    "source": "news-aggregator",
+    "discoveredAt": "2025-09-02T15:53:07.619Z",
+    "score": 0.8,
+    "lastChecked": null,
+    "active": true
+  }
+}

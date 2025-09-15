@@ -1,0 +1,4549 @@
+{
+  "72c4bd35730309112b97b132b64680bc287f918e34aa87dfa0ce3ee7f0a725f5": {
+    "id": "72c4bd35730309112b97b132b64680bc287f918e34aa87dfa0ce3ee7f0a725f5",
+    "type": "ip",
+    "value": "162.243.103.246",
+    "category": "c2_server",
+    "metadata": {
+      "port": 8080,
+      "malware": "Emotet",
+      "status": "offline",
+      "source": "Feodo Tracker C2s",
+      "confidence": "high",
+      "timestamp": "2025-09-02T16:34:42.776Z",
+      "created": "2025-09-02T16:34:42.777Z",
+      "updated": "2025-09-02T16:34:42.777Z",
+      "sources": [
+        "Feodo Tracker C2s"
+      ]
+    }
+  },
+  "3717bd2dfb442a5064890f4d2b9294f40b3de75d93eee16f29f33d6b3df5fb78": {
+    "id": "3717bd2dfb442a5064890f4d2b9294f40b3de75d93eee16f29f33d6b3df5fb78",
+    "type": "domain",
+    "value": "class.phpmailer",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.618Z",
+      "updated": "2025-09-02T16:34:43.618Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ac85ea8ca8c2a809842b4780538ab6c0a1bb37616caf9b83b312a86ebdfb09eb": {
+    "id": "ac85ea8ca8c2a809842b4780538ab6c0a1bb37616caf9b83b312a86ebdfb09eb",
+    "type": "domain",
+    "value": "hedwig.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.618Z",
+      "updated": "2025-09-02T16:34:43.618Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f9c1d13b7fd7887ffa947e353f92e970890b1cbecc440deda9edb8ae7fa5e094": {
+    "id": "f9c1d13b7fd7887ffa947e353f92e970890b1cbecc440deda9edb8ae7fa5e094",
+    "type": "domain",
+    "value": "DHCPS6.BRIDGE",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.618Z",
+      "updated": "2025-09-02T16:34:43.618Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e7e0d5376ba27996a065e08812e47cbd422dcd1a9a3e065cd73621ca4dd158d2": {
+    "id": "e7e0d5376ba27996a065e08812e47cbd422dcd1a9a3e065cd73621ca4dd158d2",
+    "type": "domain",
+    "value": "-1.xml",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.618Z",
+      "updated": "2025-09-02T16:34:43.618Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1a62cea376276c6e7a6fb0e9d70888d6b8757b5e0d8a9bae78ee20e5508e0561": {
+    "id": "1a62cea376276c6e7a6fb0e9d70888d6b8757b5e0d8a9bae78ee20e5508e0561",
+    "type": "domain",
+    "value": "show.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6513e3ca8eb12ee37ab3841fcba087621d4f9566a45d88e199a36dada25937aa": {
+    "id": "6513e3ca8eb12ee37ab3841fcba087621d4f9566a45d88e199a36dada25937aa",
+    "type": "domain",
+    "value": "php.ini",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a2757b332b90ce6f890f40d9b07c0f82b8fb5bf76a28bcd65072d860882bb439": {
+    "id": "a2757b332b90ce6f890f40d9b07c0f82b8fb5bf76a28bcd65072d860882bb439",
+    "type": "domain",
+    "value": "mainfunction.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "42af2041bf89caba1b6f2d3f4944905a219db1f2ad72d483afbe94fd672126e3": {
+    "id": "42af2041bf89caba1b6f2d3f4944905a219db1f2ad72d483afbe94fd672126e3",
+    "type": "domain",
+    "value": "Sitecore.Security",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "85f45357bc05d7817d81de0ec742b5477935d7238c8f95af5a0c30ebb0450acc": {
+    "id": "85f45357bc05d7817d81de0ec742b5477935d7238c8f95af5a0c30ebb0450acc",
+    "type": "domain",
+    "value": "upload.apsx",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4c5f224ffe350b021c7590f047e765818d6725b288221c892e8adca46bbb3378": {
+    "id": "4c5f224ffe350b021c7590f047e765818d6725b288221c892e8adca46bbb3378",
+    "type": "domain",
+    "value": "timeoutWarning.asp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "eb447ad0559bd94071ffe15df7112d0b2d1c5b7f3d3734635ce62099551af97f": {
+    "id": "eb447ad0559bd94071ffe15df7112d0b2d1c5b7f3d3734635ce62099551af97f",
+    "type": "domain",
+    "value": "www.oracle",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ddb609816ed12567eb4777ef09eb22e41009778b1f478e973740acba44f0fbf2": {
+    "id": "ddb609816ed12567eb4777ef09eb22e41009778b1f478e973740acba44f0fbf2",
+    "type": "domain",
+    "value": "cpujan2024.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b17355d1ffc0675de76f5a45fa04e00e315f805b691d55edeb59fd3addf2d517": {
+    "id": "b17355d1ffc0675de76f5a45fa04e00e315f805b691d55edeb59fd3addf2d517",
+    "type": "domain",
+    "value": "nvd.nist",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.633Z",
+      "updated": "2025-09-02T16:34:43.633Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7d8f255c639a42322a4c258b63d0cfc073b030fc631f6188db88c905beccc38e": {
+    "id": "7d8f255c639a42322a4c258b63d0cfc073b030fc631f6188db88c905beccc38e",
+    "type": "domain",
+    "value": "helpx.adobe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "875b9c288dd5caa37c1201c227ed4c548a4e33f496cf25d3c91a12533a0e7263": {
+    "id": "875b9c288dd5caa37c1201c227ed4c548a4e33f496cf25d3c91a12533a0e7263",
+    "type": "domain",
+    "value": "apsb17-14.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e512d07be0d8dcb12d03685bc157372b2d87898bcb1101c7a0ecf3515dd6ef2e": {
+    "id": "e512d07be0d8dcb12d03685bc157372b2d87898bcb1101c7a0ecf3515dd6ef2e",
+    "type": "domain",
+    "value": "security.paloaltonetworks",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8c83fffbb985ba6bfb691f4b6a832fc004b78f7dd31bccd6d98beeb551f1277a": {
+    "id": "8c83fffbb985ba6bfb691f4b6a832fc004b78f7dd31bccd6d98beeb551f1277a",
+    "type": "domain",
+    "value": "github.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5881fb86f3e0a336aed17e2f24699f65c30bca5887717de809e9cb2b4634a071": {
+    "id": "5881fb86f3e0a336aed17e2f24699f65c30bca5887717de809e9cb2b4634a071",
+    "type": "domain",
+    "value": "psirt.global",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3f5a577ea283eef82927e1f463aa1b2e7c5fbd4fdb70a4c05e02e402c6b5f977": {
+    "id": "3f5a577ea283eef82927e1f463aa1b2e7c5fbd4fdb70a4c05e02e402c6b5f977",
+    "type": "domain",
+    "value": "sonicwall.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "75da108a2ad46740e0f8c9ac22541bb6ba57abf08b0a92493dd62499af011dc0": {
+    "id": "75da108a2ad46740e0f8c9ac22541bb6ba57abf08b0a92493dd62499af011dc0",
+    "type": "domain",
+    "value": "simple-help.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.619Z",
+      "updated": "2025-09-02T16:34:43.619Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2ca55c2dee6bfc0fe6a5f73dc6fcae5863e2dd0dd7a5df8668d9c7ab39124d00": {
+    "id": "2ca55c2dee6bfc0fe6a5f73dc6fcae5863e2dd0dd7a5df8668d9c7ab39124d00",
+    "type": "domain",
+    "value": "www.cisa",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "52e198b5ddf4f654f848e447c1c7e792033f5d2f4d3bef9417eccd32e9f2d798": {
+    "id": "52e198b5ddf4f654f848e447c1c7e792033f5d2f4d3bef9417eccd32e9f2d798",
+    "type": "domain",
+    "value": "support.apple",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "22b822e55897cff0a63aa462b16ba3be05963807b57ce67be79fc9029c543857": {
+    "id": "22b822e55897cff0a63aa462b16ba3be05963807b57ce67be79fc9029c543857",
+    "type": "domain",
+    "value": "www.zyxel",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "795fa231c22ef3f923ca547514a8310582e929ee07f0213961b81a15233064a0": {
+    "id": "795fa231c22ef3f923ca547514a8310582e929ee07f0213961b81a15233064a0",
+    "type": "domain",
+    "value": "msrc.microsoft",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2dee9e251b2a538b2bda5382096fb65ba7f467d36f34ecbfef67e4fd4a9910d0": {
+    "id": "2dee9e251b2a538b2bda5382096fb65ba7f467d36f34ecbfef67e4fd4a9910d0",
+    "type": "domain",
+    "value": "learn.assetlifecycle",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b7c4b88ddd09275adb5500df03e0427097555322647c0f44b2c5bc0a9369b73a": {
+    "id": "b7c4b88ddd09275adb5500df03e0427097555322647c0f44b2c5bc0a9369b73a",
+    "type": "domain",
+    "value": "trimble.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6586b2b232099f7f3c3c90d28ef5f37e27eb0ad33a3c05d46f2e7c5d2a5bab3e": {
+    "id": "6586b2b232099f7f3c3c90d28ef5f37e27eb0ad33a3c05d46f2e7c5d2a5bab3e",
+    "type": "domain",
+    "value": "community.sophos",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7f6b853cf4063a907dd7f6d631c721b5eed1e8a332275fc5a7d004b9374227b2": {
+    "id": "7f6b853cf4063a907dd7f6d631c721b5eed1e8a332275fc5a7d004b9374227b2",
+    "type": "domain",
+    "value": "support.sophos",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a261b5aaf87d4df646d88f6bc7fcc51a2f0a797a2061cecbe6cbc4e8e606f2a1": {
+    "id": "a261b5aaf87d4df646d88f6bc7fcc51a2f0a797a2061cecbe6cbc4e8e606f2a1",
+    "type": "domain",
+    "value": "mDNSResponder.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "28eeea41f5f9bebe6ae570ed6e5638a146b21a26db00d8a904a062d086d539b5": {
+    "id": "28eeea41f5f9bebe6ae570ed6e5638a146b21a26db00d8a904a062d086d539b5",
+    "type": "domain",
+    "value": "www.getdante",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a62f6756d3d0064e3186591aab73f7bd86951d5058f54a88cf820f4b1c114305": {
+    "id": "a62f6756d3d0064e3186591aab73f7bd86951d5058f54a88cf820f4b1c114305",
+    "type": "domain",
+    "value": "7-zip.org",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "041f46c186318cad0ebde299e0befb15736a3bde16fe4fbb5b5a4502f97b9b4b": {
+    "id": "041f46c186318cad0ebde299e0befb15736a3bde16fe4fbb5b5a4502f97b9b4b",
+    "type": "domain",
+    "value": "history.txt",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "17e692237ab37482ee6257b1c1e5b4bfa44f9b2ced9a546dc1588f0c833442e8": {
+    "id": "17e692237ab37482ee6257b1c1e5b4bfa44f9b2ced9a546dc1588f0c833442e8",
+    "type": "domain",
+    "value": "www.paessler",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "28be91b4d4ace7d8b4ce7fe8ae25c2ce6bcc20ff696c997281b425cebb2452ab": {
+    "id": "28be91b4d4ace7d8b4ce7fe8ae25c2ce6bcc20ff696c997281b425cebb2452ab",
+    "type": "domain",
+    "value": "docs.aviatrix",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "38cb5cbff6258200cf6097012c2f3ab5bc7dc22953f6142b9b850c9f63d16877": {
+    "id": "38cb5cbff6258200cf6097012c2f3ab5bc7dc22953f6142b9b850c9f63d16877",
+    "type": "domain",
+    "value": "psirt-advisories.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "05b9f34fb32a6e42d6995fce72e8624cdc9775916a3c37a61ba776b8e1b07284": {
+    "id": "05b9f34fb32a6e42d6995fce72e8624cdc9775916a3c37a61ba776b8e1b07284",
+    "type": "domain",
+    "value": "Node.js",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "baa494b9d80f9de72d98111a80acf628b0c9740543c38a05ec28810da9cb7926": {
+    "id": "baa494b9d80f9de72d98111a80acf628b0c9740543c38a05ec28810da9cb7926",
+    "type": "domain",
+    "value": "fortiguard.fortinet",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "27b48368169d6545a4ee9273a78435607221b6a79f4ced5d8136be7909c349d6": {
+    "id": "27b48368169d6545a4ee9273a78435607221b6a79f4ced5d8136be7909c349d6",
+    "type": "domain",
+    "value": "community.qlik",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b7419e73dd5adbd12f35c6be3a93ea3a5abec018fd9bfad22ac032cf6bb94e79": {
+    "id": "b7419e73dd5adbd12f35c6be3a93ea3a5abec018fd9bfad22ac032cf6bb94e79",
+    "type": "domain",
+    "value": "www.beyondtrust",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8762b3d8facd791037595da4535fbe1d5b3843e04b2978a8390baae5e933b3d6": {
+    "id": "8762b3d8facd791037595da4535fbe1d5b3843e04b2978a8390baae5e933b3d6",
+    "type": "domain",
+    "value": "www.acclaimsystems",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6bb7257bcb39e7d2f603092fe787585f820e630611d861e02f838f0a75d4a27a": {
+    "id": "6bb7257bcb39e7d2f603092fe787585f820e630611d861e02f838f0a75d4a27a",
+    "type": "domain",
+    "value": "www.tnatc",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f30ec853dcc30812f1c91f26b47cc19568dc943f4a4df7af2ada756c912eab36": {
+    "id": "f30ec853dcc30812f1c91f26b47cc19568dc943f4a4df7af2ada756c912eab36",
+    "type": "domain",
+    "value": "reolink.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2b647f11b0e533f95a28f5b3a5077656190cc1b23aeac0f73ff82721cd3dd572": {
+    "id": "2b647f11b0e533f95a28f5b3a5077656190cc1b23aeac0f73ff82721cd3dd572",
+    "type": "domain",
+    "value": "nuuo.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9dee881b15e69f460042b0d50aa59eb7c9e4bd2c3a5a17cba4a61d6dfd11a1ed": {
+    "id": "9dee881b15e69f460042b0d50aa59eb7c9e4bd2c3a5a17cba4a61d6dfd11a1ed",
+    "type": "domain",
+    "value": "NVRmini-2-and-NVRsolo-series.pdf",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8cb62d8cceaf860d0ec78d7c2133682a250778923c1c4adbc594b46ca0f99d75": {
+    "id": "8cb62d8cceaf860d0ec78d7c2133682a250778923c1c4adbc594b46ca0f99d75",
+    "type": "domain",
+    "value": "BFNVRmini-2-and-NVRsolo-series.pdf",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e30a988d0fa0fc5b5dc989c8d4bd3a9465701db7fe41fae8584d66a5dcdcfde7": {
+    "id": "e30a988d0fa0fc5b5dc989c8d4bd3a9465701db7fe41fae8584d66a5dcdcfde7",
+    "type": "domain",
+    "value": "apsb24-14.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ea2861b514fd302a4af34c5440b37a760245cbb47c3e0765c9b4b49e318da206": {
+    "id": "ea2861b514fd302a4af34c5440b37a760245cbb47c3e0765c9b4b49e318da206",
+    "type": "domain",
+    "value": "cyberpanel.net",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "38bbfaadbf47621d092e12069ffc1336ae04e618098110f6da4c79dac9e2e392": {
+    "id": "38bbfaadbf47621d092e12069ffc1336ae04e618098110f6da4c79dac9e2e392",
+    "type": "domain",
+    "value": "options.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "621f879a063495cb95bc0a458c9e0e451343397cb76474afd2e0ed8f1b6f36ae": {
+    "id": "621f879a063495cb95bc0a458c9e0e451343397cb76474afd2e0ed8f1b6f36ae",
+    "type": "domain",
+    "value": "support.arraynetworks",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e9038487a9b3f96e491d4b9bce1f36829ecf165fb54b7d9bc302bf87d1b9b450": {
+    "id": "e9038487a9b3f96e491d4b9bce1f36829ecf165fb54b7d9bc302bf87d1b9b450",
+    "type": "domain",
+    "value": "supportportal.arraynetworks",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "bd3d1e9e6fe6620aae3dc17c35fd9c04c00237b2e5e38a9e10accd5d3351a01a": {
+    "id": "bd3d1e9e6fe6620aae3dc17c35fd9c04c00237b2e5e38a9e10accd5d3351a01a",
+    "type": "domain",
+    "value": "alert-cve-2024-21287.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8242e3a7511a6842aa2f148c0b83e1166076ff9a62265e4180d316d9cc5dade3": {
+    "id": "8242e3a7511a6842aa2f148c0b83e1166076ff9a62265e4180d316d9cc5dade3",
+    "type": "domain",
+    "value": "support.broadcom",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e6acd82e927a11cca10324868dc3a7ba628771dd27913c3a4c2629650a9032ac": {
+    "id": "e6acd82e927a11cca10324868dc3a7ba628771dd27913c3a4c2629650a9032ac",
+    "type": "domain",
+    "value": "web.xml",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b4a67ab81950ee9feb66dfbfd44e7fb37fdb0370d5e82dc4b1c9a7e6ee28fdbb": {
+    "id": "b4a67ab81950ee9feb66dfbfd44e7fb37fdb0370d5e82dc4b1c9a7e6ee28fdbb",
+    "type": "domain",
+    "value": "jira.atlassian",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2f7e5594b8d760097d55abd0c043a7781e8ea991a066ae2c2df7f1c1fcec3aa4": {
+    "id": "2f7e5594b8d760097d55abd0c043a7781e8ea991a066ae2c2df7f1c1fcec3aa4",
+    "type": "domain",
+    "value": "sec.cloudapps",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5c40c4c2139717ee03afcc8b0628d65274fdc5f55fd5c0f6d6f2f36a24e07bf6": {
+    "id": "5c40c4c2139717ee03afcc8b0628d65274fdc5f55fd5c0f6d6f2f36a24e07bf6",
+    "type": "domain",
+    "value": "cisco.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "c6ce04cef7231f1e0d9ec2ca8351b04bb9965049889a5c09cef6da85ed95317e": {
+    "id": "c6ce04cef7231f1e0d9ec2ca8351b04bb9965049889a5c09cef6da85ed95317e",
+    "type": "domain",
+    "value": "www.nazgul",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "0aa4bbf9cfd120704153c1da04d6707604f85d97d75b293d4096667e4c59ed56": {
+    "id": "0aa4bbf9cfd120704153c1da04d6707604f85d97d75b293d4096667e4c59ed56",
+    "type": "domain",
+    "value": "source.android",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7e848f5402599033703ad0c75ff60ea3fdbe48e775d3a8cb7d86cf2a3932105b": {
+    "id": "7e848f5402599033703ad0c75ff60ea3fdbe48e775d3a8cb7d86cf2a3932105b",
+    "type": "domain",
+    "value": "param.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b66584a66c048261c4d60e76519f38608bc1891c9b7aa93bd53757198866d485": {
+    "id": "b66584a66c048261c4d60e76519f38608bc1891c9b7aa93bd53757198866d485",
+    "type": "domain",
+    "value": "ptzoptics.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d431264723b0e0ea80514b17773408117b7893209373d013d69a6d5d262c1aff": {
+    "id": "d431264723b0e0ea80514b17773408117b7893209373d013d69a6d5d262c1aff",
+    "type": "domain",
+    "value": "support.sciencelogic",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.620Z",
+      "updated": "2025-09-02T16:34:43.620Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "22a28375d8209b84d0bfeea6fdfaf9eb4278962f72ba28c813b05229f693ff09": {
+    "id": "22a28375d8209b84d0bfeea6fdfaf9eb4278962f72ba28c813b05229f693ff09",
+    "type": "domain",
+    "value": "www.veeam",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d2d82f4d148094717d9b558685ad0a2f0ba51757f56385494b83ccd363c95b53": {
+    "id": "d2d82f4d148094717d9b558685ad0a2f0ba51757f56385494b83ccd363c95b53",
+    "type": "domain",
+    "value": "www.solarwinds",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "24c03525631e72f863c7180c24e8fa3f04f153d621386f79b96c005683412ad6": {
+    "id": "24c03525631e72f863c7180c24e8fa3f04f153d621386f79b96c005683412ad6",
+    "type": "domain",
+    "value": "www.mozilla",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "42bcf69197692814c45c98d17a14b3041a4f6b58adf3f14634f44db0053649c1": {
+    "id": "42bcf69197692814c45c98d17a14b3041a4f6b58adf3f14634f44db0053649c1",
+    "type": "domain",
+    "value": "git.codelinaro",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "850a9741e138fb2d1a5392caa35dd0b8c8d2d3c4278d22c1ef603f3bb5eabee4": {
+    "id": "850a9741e138fb2d1a5392caa35dd0b8c8d2d3c4278d22c1ef603f3bb5eabee4",
+    "type": "hash",
+    "value": "0e27b6c7d2bd8d0453e4465ac2ca49a8f8c440e2",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "49863d4df81fb8c44b9b779762edb3b8118e2e978becbb9aea9ce4082251455c": {
+    "id": "49863d4df81fb8c44b9b779762edb3b8118e2e978becbb9aea9ce4082251455c",
+    "type": "domain",
+    "value": "wiki.zimbra",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4c822258004d3ca48d3853938d6d0f7a53867aec6f174c9608663e212b6755de": {
+    "id": "4c822258004d3ca48d3853938d6d0f7a53867aec6f174c9608663e212b6755de",
+    "type": "domain",
+    "value": "forums.ivanti",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "36626208cf1e27626c32c953078cdbcaae745294b11510d72ac7238bf548de6e": {
+    "id": "36626208cf1e27626c32c953078cdbcaae745294b11510d72ac7238bf548de6e",
+    "type": "domain",
+    "value": "web.archive",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e9c52c4eebd646bd81431b7dde1431ea3ba96fdb8e86dc39598b9fbf2fd1fc9b": {
+    "id": "e9c52c4eebd646bd81431b7dde1431ea3ba96fdb8e86dc39598b9fbf2fd1fc9b",
+    "type": "domain",
+    "value": "wiki.scn",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2de3386e5e83a7d20c4f5daa801ec645b4204e5bc18ef29e0cb0356b07e222fd": {
+    "id": "2de3386e5e83a7d20c4f5daa801ec645b4204e5bc18ef29e0cb0356b07e222fd",
+    "type": "domain",
+    "value": "sap.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "21ca7b6763039807ca085888eec083d4ca47ef1d93c3b2048d6ed6029476b860": {
+    "id": "21ca7b6763039807ca085888eec083d4ca47ef1d93c3b2048d6ed6029476b860",
+    "type": "domain",
+    "value": "viewpage.action",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "106b6ca41c365efc5a9cf53a08fca04de9b74a9aa97b0d3318162b9ee81dff4e": {
+    "id": "106b6ca41c365efc5a9cf53a08fca04de9b74a9aa97b0d3318162b9ee81dff4e",
+    "type": "domain",
+    "value": "ping.ccp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "04acd3d7c7d041aad1c5711b44070d4aa04025afd43d529f5ea9d4a9bbccd618": {
+    "id": "04acd3d7c7d041aad1c5711b44070d4aa04025afd43d529f5ea9d4a9bbccd618",
+    "type": "domain",
+    "value": "supportannouncement.us",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1276f1d7af0e22565952da3d1ec0d2d40e5d9db7c98c7438cb2573b4ff375a5c": {
+    "id": "1276f1d7af0e22565952da3d1ec0d2d40e5d9db7c98c7438cb2573b4ff375a5c",
+    "type": "domain",
+    "value": "dlink.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "042702351dbcc0ea3c61f5cc59fe0480ae350975d0a83507f702a242b64478af": {
+    "id": "042702351dbcc0ea3c61f5cc59fe0480ae350975d0a83507f702a242b64478af",
+    "type": "domain",
+    "value": "publication.aspx",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "206d0e482be1aa96b3c57c2893b4a4b4b6e6a6933afb2423e1a5225459f2a59d": {
+    "id": "206d0e482be1aa96b3c57c2893b4a4b4b6e6a6933afb2423e1a5225459f2a59d",
+    "type": "domain",
+    "value": "www.adobe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4203f7f0b9da34195dd7c729b95ed88e9eb965824afbcfdf2a668f019a97ee79": {
+    "id": "4203f7f0b9da34195dd7c729b95ed88e9eb965824afbcfdf2a668f019a97ee79",
+    "type": "domain",
+    "value": "end-of-life-alternative.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9f31cae1e97a6138ba04116d4525de2e187f3764e5d717b9ea321691c1ff685b": {
+    "id": "9f31cae1e97a6138ba04116d4525de2e187f3764e5d717b9ea321691c1ff685b",
+    "type": "domain",
+    "value": "community.progress",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9e08768b5461ed452618a6e87d9623e0225783d6b4647d757fcc9e3834e9f036": {
+    "id": "9e08768b5461ed452618a6e87d9623e0225783d6b4647d757fcc9e3834e9f036",
+    "type": "domain",
+    "value": "promecefpluginhost.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d4639f4489603a4bf64c214a757138c44f439b6bea84bab8258a10085c573bb9": {
+    "id": "d4639f4489603a4bf64c214a757138c44f439b6bea84bab8258a10085c573bb9",
+    "type": "domain",
+    "value": "www.draytek",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1190a3b23e207b48767b638091a3b6e160a386fd9a988f4b71fdb9f18794cb56": {
+    "id": "1190a3b23e207b48767b638091a3b6e160a386fd9a988f4b71fdb9f18794cb56",
+    "type": "domain",
+    "value": "versa-networks.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1754e3dd59a450bebd16d9056fd082261b74fd40e15d0dea396281a153b55f19": {
+    "id": "1754e3dd59a450bebd16d9056fd082261b74fd40e15d0dea396281a153b55f19",
+    "type": "domain",
+    "value": "www.dahuasecurity",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "55b5aeea65c7bc171ce303f6df80d314ae769b00d7d031da611816f3d51aece2": {
+    "id": "55b5aeea65c7bc171ce303f6df80d314ae769b00d7d031da611816f3d51aece2",
+    "type": "domain",
+    "value": "www.jenkins",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8e35c077e7c3b5b9cb562480d61bf8101db5e9c6c3164bedbc139c1aa22f989b": {
+    "id": "8e35c077e7c3b5b9cb562480d61bf8101db5e9c6c3164bedbc139c1aa22f989b",
+    "type": "domain",
+    "value": "security-advisory.acronis",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "df344b44d44f8f2d1b78b7e3b2e3e6fdbe4d8897214574c7ce47e8a33e359a83": {
+    "id": "df344b44d44f8f2d1b78b7e3b2e3e6fdbe4d8897214574c7ce47e8a33e359a83",
+    "type": "domain",
+    "value": "www.twilio",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7c1133673d49f8787591bf98aed4dd90429c6959cfe59b73599df97dfb912a77": {
+    "id": "7c1133673d49f8787591bf98aed4dd90429c6959cfe59b73599df97dfb912a77",
+    "type": "domain",
+    "value": "learn.microsoft",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e7db2afc29a5ffb84d2d38741688383d56e25b0bb553c89bbc5b7e6e60c78540": {
+    "id": "e7db2afc29a5ffb84d2d38741688383d56e25b0bb553c89bbc5b7e6e60c78540",
+    "type": "domain",
+    "value": "www.vmware",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7ced7c271b551e3ae06f29aeeaad21226b64b39565e81bf5dccaa60e38db5e9f": {
+    "id": "7ced7c271b551e3ae06f29aeeaad21226b64b39565e81bf5dccaa60e38db5e9f",
+    "type": "domain",
+    "value": "VMSA-2022-0009.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "aa62256e557f44b070bc4fbfd2f6539a517dee582a4cf8a8099662f91b943c12": {
+    "id": "aa62256e557f44b070bc4fbfd2f6539a517dee582a4cf8a8099662f91b943c12",
+    "type": "domain",
+    "value": "apsb24-40.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.621Z",
+      "updated": "2025-09-02T16:34:43.621Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d82f4d797a254297fb5731d2d2004a415c25c93f5f494b7303b4deceff4fd12a": {
+    "id": "d82f4d797a254297fb5731d2d2004a415c25c93f5f494b7303b4deceff4fd12a",
+    "type": "domain",
+    "value": "roundcube.net",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "81369549db9801e6503dcd61e7d3600c2e5f662b82d7129120db2006956df508": {
+    "id": "81369549db9801e6503dcd61e7d3600c2e5f662b82d7129120db2006956df508",
+    "type": "domain",
+    "value": "docs.telerik",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b365a988f8e5022826fc6bce1b8ace313b6b6c8009cc08c6a7ef11fead818874": {
+    "id": "b365a988f8e5022826fc6bce1b8ace313b6b6c8009cc08c6a7ef11fead818874",
+    "type": "domain",
+    "value": "developer.arm",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4b362b87e696e41558750854b5041f0d6e3034bf103159d276b78ea83d30bc97": {
+    "id": "4b362b87e696e41558750854b5041f0d6e3034bf103159d276b78ea83d30bc97",
+    "type": "domain",
+    "value": "ffmpeg.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7e5b62c016471eae1f506531d1f9408a6dfa820dbd9bd08837811ee7c20ca213": {
+    "id": "7e5b62c016471eae1f506531d1f9408a6dfa820dbd9bd08837811ee7c20ca213",
+    "type": "domain",
+    "value": "fffmpeg.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "eb617bdc0968f576313487a274657493fa7a6ad1aa203059a075196dca49ac11": {
+    "id": "eb617bdc0968f576313487a274657493fa7a6ad1aa203059a075196dca49ac11",
+    "type": "hash",
+    "value": "421a4ad2615941b177b6ec4ab5e239c14e62af2ab07c6df1741e2a62223223c4",
+    "category": "sha256",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3d241f18ff680789cfa46d6751e2029347ab95307ebb9e2b3e8522fdf45487f0": {
+    "id": "3d241f18ff680789cfa46d6751e2029347ab95307ebb9e2b3e8522fdf45487f0",
+    "type": "domain",
+    "value": "chromereleases.googleblog",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4d4052937f6bd90278f5dfab98c77eb0960221104a19901ee36ea473d986530c": {
+    "id": "4d4052937f6bd90278f5dfab98c77eb0960221104a19901ee36ea473d986530c",
+    "type": "domain",
+    "value": "getcfg.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ba3206168cd918e8afbe678749d1c4728b2842d836a00926bf5d0cf671d39c9a": {
+    "id": "ba3206168cd918e8afbe678749d1c4728b2842d836a00926bf5d0cf671d39c9a",
+    "type": "domain",
+    "value": "legacy.us",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4ff25d44e1bb7727258d8518b930e00a392a7146e277a56c168bbb7f22be824f": {
+    "id": "4ff25d44e1bb7727258d8518b930e00a392a7146e277a56c168bbb7f22be824f",
+    "type": "domain",
+    "value": "product.aspx",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8ef42f99618d08eae0d0dee0442be307f02c69e55dec70a2f46c384c504d4703": {
+    "id": "8ef42f99618d08eae0d0dee0442be307f02c69e55dec70a2f46c384c504d4703",
+    "type": "hash",
+    "value": "2b09e95d90ff4cb38830ecc04c89cee5",
+    "category": "md5",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "439b7f7540dc82b83f83c089049a36630b670dc21774e6767fd70a47d1fca724": {
+    "id": "439b7f7540dc82b83f83c089049a36630b670dc21774e6767fd70a47d1fca724",
+    "type": "hash",
+    "value": "4587b63118524aec911191cc81605283",
+    "category": "md5",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d73eacf93995c13c771e7bd933e5187eabc980553f7a40ee7c6ed57ec548fc62": {
+    "id": "d73eacf93995c13c771e7bd933e5187eabc980553f7a40ee7c6ed57ec548fc62",
+    "type": "domain",
+    "value": "about.gitlab",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b909b0227db8e1d822748752647bcee5458b5645dfc948bd75faaf7fb2da8fa0": {
+    "id": "b909b0227db8e1d822748752647bcee5458b5645dfc948bd75faaf7fb2da8fa0",
+    "type": "domain",
+    "value": "www.crushftp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "13126490a9d07b9da857ef4aff21b50b981b0e0d9c1659654c9260b1adc41744": {
+    "id": "13126490a9d07b9da857ef4aff21b50b981b0e0d9c1659654c9260b1adc41744",
+    "type": "domain",
+    "value": "Wiki.jsp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ff7942e2e6ee2b47ab6ff2acd88d2712a06ed59d4473782ed401e3fb469fa4be": {
+    "id": "ff7942e2e6ee2b47ab6ff2acd88d2712a06ed59d4473782ed401e3fb469fa4be",
+    "type": "domain",
+    "value": "linear-solutions.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9d45ac3af3edb982b82028eb7609eeb0c0dfcdd5ede1cbc4ef16c4d89da3c827": {
+    "id": "9d45ac3af3edb982b82028eb7609eeb0c0dfcdd5ede1cbc4ef16c4d89da3c827",
+    "type": "domain",
+    "value": "E3-Bulletin-06-27-2023.pdf",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "af762f01cff14f3b2bac906f88740fe047e43815cbfd4f1f68ed463e8b5b188b": {
+    "id": "af762f01cff14f3b2bac906f88740fe047e43815cbfd4f1f68ed463e8b5b188b",
+    "type": "domain",
+    "value": "www.fortiguard",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "26c2e50b00333bcbb49201e6c18a19ebfae66402236cf3885dc17ae6b18030bb": {
+    "id": "26c2e50b00333bcbb49201e6c18a19ebfae66402236cf3885dc17ae6b18030bb",
+    "type": "domain",
+    "value": "www.jetbrains",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a9ef4013201c42529e3d7268d30b71f96b51cee055fc9b7e0bb50c8dcc4fb2be": {
+    "id": "a9ef4013201c42529e3d7268d30b71f96b51cee055fc9b7e0bb50c8dcc4fb2be",
+    "type": "domain",
+    "value": "teamcity-2023-11-4-release-notes.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "545bb6c4541c9ba78f67e2f9b1ca7708d2b4623c50f79ccb5f31413849916881": {
+    "id": "545bb6c4541c9ba78f67e2f9b1ca7708d2b4623c50f79ccb5f31413849916881",
+    "type": "domain",
+    "value": "networkDiag.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f46e16c5db30b36d1093ad8719c98ea9bde276ef0b7199ef3b7b7931845bc7d2": {
+    "id": "f46e16c5db30b36d1093ad8719c98ea9bde276ef0b7199ef3b7b7931845bc7d2",
+    "type": "domain",
+    "value": "www.sunhillo",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "89839f5dd82a6e793e4351cbdddbb7dd5b672d425dd1f1742055af2cf13a955a": {
+    "id": "89839f5dd82a6e793e4351cbdddbb7dd5b672d425dd1f1742055af2cf13a955a",
+    "type": "domain",
+    "value": "appid.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2afb1dc889f6a5de555dff12e0574c7eea7ff3ee2dfd6eed8176bef36ec6621d": {
+    "id": "2afb1dc889f6a5de555dff12e0574c7eea7ff3ee2dfd6eed8176bef36ec6621d",
+    "type": "domain",
+    "value": "www.connectwise",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "57bba708f1b675e615207e23218f96ecd9f874f6ca0fbae0a1f6afab5d053c48": {
+    "id": "57bba708f1b675e615207e23218f96ecd9f874f6ca0fbae0a1f6afab5d053c48",
+    "type": "domain",
+    "value": "tools.cisco",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "bb1f66c1c1f301fde55693637acb029309b190b3ba16c5cd9e6c357b1717bef4": {
+    "id": "bb1f66c1c1f301fde55693637acb029309b190b3ba16c5cd9e6c357b1717bef4",
+    "type": "domain",
+    "value": "confluence.atlassian",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "854dbedd28c712d7473eee010f71bead91e284d9e0d8ba65038d4872121274a2": {
+    "id": "854dbedd28c712d7473eee010f71bead91e284d9e0d8ba65038d4872121274a2",
+    "type": "domain",
+    "value": "cve-2023-22527-rce-remote-code-execution-vulnerability-in-confluence-data-center-and-confluence-server-1333990257.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e2d83e79a1196dd6649149018b27e41bb0937298cd4a3ba245f30a3fd047673d": {
+    "id": "e2d83e79a1196dd6649149018b27e41bb0937298cd4a3ba245f30a3fd047673d",
+    "type": "domain",
+    "value": "VMSA-2023-0023.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4ae992cf39da5173186858080a254c853e13c1ca9015fe31c511bd51844bc5c5": {
+    "id": "4ae992cf39da5173186858080a254c853e13c1ca9015fe31c511bd51844bc5c5",
+    "type": "domain",
+    "value": "laravel.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e7c46b044b316e0bb668dcbd771b18a581883b1608aa716a5c7c14de3b6b0d00": {
+    "id": "e7c46b044b316e0bb668dcbd771b18a581883b1608aa716a5c7c14de3b6b0d00",
+    "type": "domain",
+    "value": "developer.joomla",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3a170846732b2d8dd76b849e0b46d4aa073438d6702963ea19f8f76f0e05dc42": {
+    "id": "3a170846732b2d8dd76b849e0b46d4aa073438d6702963ea19f8f76f0e05dc42",
+    "type": "domain",
+    "value": "894-20230201-core-improper-access-check-in-webservice-endpoints.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5f2ffa7b299ec8c0ab8cf0474ba37fcd1b2ba55ebe15a59c21ba7444266273cf": {
+    "id": "5f2ffa7b299ec8c0ab8cf0474ba37fcd1b2ba55ebe15a59c21ba7444266273cf",
+    "type": "domain",
+    "value": "login.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "96f3beca0cb48610a23335934e735cce865dd2ec3871401f5bb674143fd1f8f5": {
+    "id": "96f3beca0cb48610a23335934e735cce865dd2ec3871401f5bb674143fd1f8f5",
+    "type": "domain",
+    "value": "lists.apache",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e27a0595a50215f12fdc52ddd7636d40931979d8efbe66f2a2c7bc4a5bda4510": {
+    "id": "e27a0595a50215f12fdc52ddd7636d40931979d8efbe66f2a2c7bc4a5bda4510",
+    "type": "domain",
+    "value": "apsb23-40.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7d95ab9340bf8fd3dd71fc0679dc80a9d31e5970f08574f4f7fbf15fa6f91481": {
+    "id": "7d95ab9340bf8fd3dd71fc0679dc80a9d31e5970f08574f4f7fbf15fa6f91481",
+    "type": "domain",
+    "value": "apsb23-41.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.622Z",
+      "updated": "2025-09-02T16:34:43.622Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "93d74c8e3a56b9d98f8185a9d75b00da3d796363620034fa1ded6d7950d6844a": {
+    "id": "93d74c8e3a56b9d98f8185a9d75b00da3d796363620034fa1ded6d7950d6844a",
+    "type": "domain",
+    "value": "www.qnap",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "63ef56ec70b9652ada527dddb732b7a3bc9a8610435baafee3627517ab93fe5e": {
+    "id": "63ef56ec70b9652ada527dddb732b7a3bc9a8610435baafee3627517ab93fe5e",
+    "type": "domain",
+    "value": "GetPhpInfo.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "eee0003184a3599ccf7281944572ca311f453b8711409a5e6c8c31d2399eb905": {
+    "id": "eee0003184a3599ccf7281944572ca311f453b8711409a5e6c8c31d2399eb905",
+    "type": "domain",
+    "value": "owncloud.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "54384c16443ef974e8a880707efa8330c0b0251281aa0700e64304c0b42b7da4": {
+    "id": "54384c16443ef974e8a880707efa8330c0b0251281aa0700e64304c0b42b7da4",
+    "type": "domain",
+    "value": "ld.so",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "bae64709d313824948dd6847a8265f31031cfb31a937f840c3bad9bd66b1349f": {
+    "id": "bae64709d313824948dd6847a8265f31031cfb31a937f840c3bad9bd66b1349f",
+    "type": "domain",
+    "value": "www.sophos",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ee2efd5f8f9c20642faee2a7a2447b5bbe4ba3572eb213cbb97d054874f6bce1": {
+    "id": "ee2efd5f8f9c20642faee2a7a2447b5bbe4ba3572eb213cbb97d054874f6bce1",
+    "type": "domain",
+    "value": "cpujan2020.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "518e42d5b015c651b0972d218a81cb68c66b6ad5beb868b633e0df79a2e4fa08": {
+    "id": "518e42d5b015c651b0972d218a81cb68c66b6ad5beb868b633e0df79a2e4fa08",
+    "type": "domain",
+    "value": "www.sysaid",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8ec63a3a4a0a8cbc706137f047d0a2ba2d25f9044ed8a806b6b1640b5717d0d1": {
+    "id": "8ec63a3a4a0a8cbc706137f047d0a2ba2d25f9044ed8a806b6b1640b5717d0d1",
+    "type": "domain",
+    "value": "user.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d7ad5c132e2c24075fcfeb95eca8ac9f517a51b29588ff17d639cde262b4d49d": {
+    "id": "d7ad5c132e2c24075fcfeb95eca8ac9f517a51b29588ff17d639cde262b4d49d",
+    "type": "domain",
+    "value": "installAppPackage.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6b4310c7d399a9a240d6dcd6ee8a33b467660e4a9e8305ff724722f59eec5e89": {
+    "id": "6b4310c7d399a9a240d6dcd6ee8a33b467660e4a9e8305ff724722f59eec5e89",
+    "type": "domain",
+    "value": "cve-2023-22518-improper-authorization-vulnerability-in-confluence-data-center-and-server-1311473907.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a1bbdd0495b2de242e28221aeb98027474392c22c8e68a7abfb9480f12a87982": {
+    "id": "a1bbdd0495b2de242e28221aeb98027474392c22c8e68a7abfb9480f12a87982",
+    "type": "domain",
+    "value": "activemq.apache",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "586d78ec1bbce6cf8611d5effb0f590fa6ad3ffe9364955ba8d78dbfe9f336ae": {
+    "id": "586d78ec1bbce6cf8611d5effb0f590fa6ad3ffe9364955ba8d78dbfe9f336ae",
+    "type": "domain",
+    "value": "security-advisories.data",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "52af5c997815b99fe85fd5edfd095240cd0cd58ff53bd28ebabd7ac30c8849c0": {
+    "id": "52af5c997815b99fe85fd5edfd095240cd0cd58ff53bd28ebabd7ac30c8849c0",
+    "type": "domain",
+    "value": "CVE-2023-46604-announcement.txt",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5ea68f9b9bb6db292222b6e7f7bb2cee1b27a64b0a78d9fdd55b4c001a49dc1f": {
+    "id": "5ea68f9b9bb6db292222b6e7f7bb2cee1b27a64b0a78d9fdd55b4c001a49dc1f",
+    "type": "domain",
+    "value": "f5.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "40d47ab6119ecad44085b5cd3bb20d9cc7f4d38e0faf2d56413e49de6b6c624e": {
+    "id": "40d47ab6119ecad44085b5cd3bb20d9cc7f4d38e0faf2d56413e49de6b6c624e",
+    "type": "domain",
+    "value": "www.netscaler",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "fc0a4029e8d49071d5d83c74f13571b8b8db1ba9d0d61c5ea0d99d57f9aa8b22": {
+    "id": "fc0a4029e8d49071d5d83c74f13571b8b8db1ba9d0d61c5ea0d99d57f9aa8b22",
+    "type": "domain",
+    "value": "apsb23-01.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "caed79dd1a0bb0ccc7cdc2ba5993e3d354a825ed3cf6ed8df7d9e36fddf7715f": {
+    "id": "caed79dd1a0bb0ccc7cdc2ba5993e3d354a825ed3cf6ed8df7d9e36fddf7715f",
+    "type": "domain",
+    "value": "cve-2023-22515-privilege-escalation-vulnerability-in-confluence-data-center-and-server-1295682276.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "35c2c9b3823352517f4942e18e1227dbe3ba0114729d18c10ca5d94f1b5e18ab": {
+    "id": "35c2c9b3823352517f4942e18e1227dbe3ba0114729d18c10ca5d94f1b5e18ab",
+    "type": "domain",
+    "value": "blog.jetbrains",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "c17434fc859b38a3aed40027d5f66231432e8dae24c252f155a0753fb8850e8c": {
+    "id": "c17434fc859b38a3aed40027d5f66231432e8dae24c252f155a0753fb8850e8c",
+    "type": "domain",
+    "value": "ajax4jsf.resource",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "84653e7279949223bda7f413448f2a4fc186a2409b861546815501dbbce5778e": {
+    "id": "84653e7279949223bda7f413448f2a4fc186a2409b861546815501dbbce5778e",
+    "type": "domain",
+    "value": "bugzilla.redhat",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "189dc373be9240ef1ae79bd6d06440788fb4dbd9a74fdd2492abe2dd0f712b61": {
+    "id": "189dc373be9240ef1ae79bd6d06440788fb4dbd9a74fdd2492abe2dd0f712b61",
+    "type": "domain",
+    "value": "success.trendmicro",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8b98d7194882752b9707e3d0176ae1932efde4410b2bf8e888b252882e29e03c": {
+    "id": "8b98d7194882752b9707e3d0176ae1932efde4410b2bf8e888b252882e29e03c",
+    "type": "domain",
+    "value": "security.samsungmobile",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4c6340d46aaebd6a83f3bd24eb800a4ae653e7f834adb20d38f349d1a6c36372": {
+    "id": "4c6340d46aaebd6a83f3bd24eb800a4ae653e7f834adb20d38f349d1a6c36372",
+    "type": "domain",
+    "value": "securityUpdate.smsb",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9fccf008b96a7c277735c82f37c1d51061b9a202515f024de78de81a336a76f0": {
+    "id": "9fccf008b96a7c277735c82f37c1d51061b9a202515f024de78de81a336a76f0",
+    "type": "domain",
+    "value": "securityadvisories.dlink",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "198ea6d60f77b6dcef73a37ac7f9d376abf8a12dc542b35de9be8f7ec6b29ff1": {
+    "id": "198ea6d60f77b6dcef73a37ac7f9d376abf8a12dc542b35de9be8f7ec6b29ff1",
+    "type": "domain",
+    "value": "apsb23-34.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d9abc24b54c721d1de01c86d5b667049b44b63623f589c69730eaef7738e861b": {
+    "id": "d9abc24b54c721d1de01c86d5b667049b44b63623f589c69730eaef7738e861b",
+    "type": "domain",
+    "value": "www.win",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5c1e044c1fd25ae4c59dfbac29091adddc70b1c29cb4060bc55bc1ea718a1de0": {
+    "id": "5c1e044c1fd25ae4c59dfbac29091adddc70b1c29cb4060bc55bc1ea718a1de0",
+    "type": "domain",
+    "value": "-rar.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "edcf9bcae2cdcee746fce28f9df533fb9d819463be4ca2190484d9670e936ae7": {
+    "id": "edcf9bcae2cdcee746fce28f9df533fb9d819463be4ca2190484d9670e936ae7",
+    "type": "domain",
+    "value": "singlenewsview.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b343eb9bf0a016ef9d321bd51717b62b28e0c9e85c6073ab83fcedf73625391c": {
+    "id": "b343eb9bf0a016ef9d321bd51717b62b28e0c9e85c6073ab83fcedf73625391c",
+    "type": "hash",
+    "value": "c5bf79590657e32554c6683296a8e8aa",
+    "category": "md5",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a0aa83b0a30e6027c054ed0ecc242f5f3d07fb2ff9e08fddf5a32c1ce8fc56fd": {
+    "id": "a0aa83b0a30e6027c054ed0ecc242f5f3d07fb2ff9e08fddf5a32c1ce8fc56fd",
+    "type": "domain",
+    "value": "www.igniterealtime",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e2fbb4823765555361d51d1f55916132c3e9a1c8b96a068e54721a29ce4624bc": {
+    "id": "e2fbb4823765555361d51d1f55916132c3e9a1c8b96a068e54721a29ce4624bc",
+    "type": "domain",
+    "value": "apsb23-25.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "92e2322a6576b51c35b1c96c046e346b87c255fe0c61b1446662964c2c87b741": {
+    "id": "92e2322a6576b51c35b1c96c046e346b87c255fe0c61b1446662964c2c87b741",
+    "type": "domain",
+    "value": "support.citrix",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "fef514bf325795eb527f1bc069a5e943a667b22b4e74e4fa98e761740e0f8bbe": {
+    "id": "fef514bf325795eb527f1bc069a5e943a667b22b4e74e4fa98e761740e0f8bbe",
+    "type": "domain",
+    "value": "ViewLog.asp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.623Z",
+      "updated": "2025-09-02T16:34:43.623Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b2987c9e701e0d082c80c89341b5679020b92ea4fa20adc324e4e76574766f8c": {
+    "id": "b2987c9e701e0d082c80c89341b5679020b92ea4fa20adc324e4e76574766f8c",
+    "type": "domain",
+    "value": "apsb23-47.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3e7b296f60c6841dde1bd45cf40d240d8bfbf06614655c461e0559b1307d2a7d": {
+    "id": "3e7b296f60c6841dde1bd45cf40d240d8bfbf06614655c461e0559b1307d2a7d",
+    "type": "domain",
+    "value": "jvn.jp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e5fdf3a7866df00cd1e8b02e4bcd955ead535c5189dea54aef894c85ab0eff7f": {
+    "id": "e5fdf3a7866df00cd1e8b02e4bcd955ead535c5189dea54aef894c85ab0eff7f",
+    "type": "domain",
+    "value": "gena.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e32e8cde521203e6f39083632f4e6becc2db7b8320702f50a17fbe1930a95c02": {
+    "id": "e32e8cde521203e6f39083632f4e6becc2db7b8320702f50a17fbe1930a95c02",
+    "type": "domain",
+    "value": "admin.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "355de857677e9d8a3213ca9f7049ea98a274d164d3781f96d57838bd0b5b04b4": {
+    "id": "355de857677e9d8a3213ca9f7049ea98a274d164d3781f96d57838bd0b5b04b4",
+    "type": "domain",
+    "value": "VMSA-2023-0013.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6979ea148aeaf115c534b3ac895443d6aef4197712fe0a46e6bfe84d0ac90d6a": {
+    "id": "6979ea148aeaf115c534b3ac895443d6aef4197712fe0a46e6bfe84d0ac90d6a",
+    "type": "domain",
+    "value": "VMSA-2023-0012.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9a8d1b01fdbe0490cc0c2498502b01ebff857db5c75894c60808b5e1578167e6": {
+    "id": "9a8d1b01fdbe0490cc0c2498502b01ebff857db5c75894c60808b5e1578167e6",
+    "type": "domain",
+    "value": "status.barracuda",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5f96df44da29251ed6b93cfbe62073bedf4482ca6e6f60e2dd27f14f8fb7858c": {
+    "id": "5f96df44da29251ed6b93cfbe62073bedf4482ca6e6f60e2dd27f14f8fb7858c",
+    "type": "domain",
+    "value": "lkml.iu",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ac7561757c3f83467e9b111dd6ea7ca449626769d163879f47c7bfe09e9cbdae": {
+    "id": "ac7561757c3f83467e9b111dd6ea7ca449626769d163879f47c7bfe09e9cbdae",
+    "type": "domain",
+    "value": "02103.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ad9b897937a61208ce5c1127b07ad1d248fbc47b74a5543ea902fc84aa73419c": {
+    "id": "ad9b897937a61208ce5c1127b07ad1d248fbc47b74a5543ea902fc84aa73419c",
+    "type": "domain",
+    "value": "06474.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f5eeba30efeb1e31890b94ddc82765f2d432a72a768e7852e294884c1a2edfab": {
+    "id": "f5eeba30efeb1e31890b94ddc82765f2d432a72a768e7852e294884c1a2edfab",
+    "type": "domain",
+    "value": "tomcat.apache",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "791fe535b25ca6527e3942c1a02ddbdddda2dba31621726ef40d97ff7184b805": {
+    "id": "791fe535b25ca6527e3942c1a02ddbdddda2dba31621726ef40d97ff7184b805",
+    "type": "domain",
+    "value": "security-9.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "0543ddce18e29cab93a1dde66b4a4aed752bdfe5c2f873581cdc37f43537cc88": {
+    "id": "0543ddce18e29cab93a1dde66b4a4aed752bdfe5c2f873581cdc37f43537cc88",
+    "type": "domain",
+    "value": "www.tp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "aa3e9673492d37adad28ff710bf95a7d9e649f6b50bdb75fb48c2a9ca73ec5ec": {
+    "id": "aa3e9673492d37adad28ff710bf95a7d9e649f6b50bdb75fb48c2a9ca73ec5ec",
+    "type": "domain",
+    "value": "-link.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "72bf05525ffff2511d586b570e6604094b00a6f4323eb5bd372e62508e396ff6": {
+    "id": "72bf05525ffff2511d586b570e6604094b00a6f4323eb5bd372e62508e396ff6",
+    "type": "domain",
+    "value": "logging.apache",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e6a6872df88b3e06625633fd4c3f19552806c71a2a29b44196b36393cb659b7b": {
+    "id": "e6a6872df88b3e06625633fd4c3f19552806c71a2a29b44196b36393cb659b7b",
+    "type": "domain",
+    "value": "security.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "55e312bb468eb61ec834f723b7cd33d43c85d1fda6363fa5c46dcbeb608290b6": {
+    "id": "55e312bb468eb61ec834f723b7cd33d43c85d1fda6363fa5c46dcbeb608290b6",
+    "type": "domain",
+    "value": "www.papercut",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "779e34774869aeaf91f4011d7f2fd6b5588fcb6a926c5eafea36638a2b90ffa9": {
+    "id": "779e34774869aeaf91f4011d7f2fd6b5588fcb6a926c5eafea36638a2b90ffa9",
+    "type": "domain",
+    "value": "novisurvey.net",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8736b2c18df21c67f51e993f6e7ed2151d40b6bf21b01f8392d29e9bc254d7c7": {
+    "id": "8736b2c18df21c67f51e993f6e7ed2151d40b6bf21b01f8392d29e9bc254d7c7",
+    "type": "domain",
+    "value": "novi-survey-security-advisory-apr-2023.aspx",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f55e33cf3c5133978f88a77f6c816fbc5ba3271d0e120e6c5dce316081be62a4": {
+    "id": "f55e33cf3c5133978f88a77f6c816fbc5ba3271d0e120e6c5dce316081be62a4",
+    "type": "domain",
+    "value": "www.veritas",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "52c2f415127db29bd7e0afcdd2da118091111fe4d5bd473c912bbe59d6186d9b": {
+    "id": "52c2f415127db29bd7e0afcdd2da118091111fe4d5bd473c912bbe59d6186d9b",
+    "type": "domain",
+    "value": "portal.msrc",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "26aec3f08f22c9750c768e3836b7b181f773088ec0fb4f4533391785fa5323fc": {
+    "id": "26aec3f08f22c9750c768e3836b7b181f773088ec0fb4f4533391785fa5323fc",
+    "type": "domain",
+    "value": "microsoft.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7fe8284b1283037d128c7e8aaee5fb722c96eb481cd86d860c722d7d9485c102": {
+    "id": "7fe8284b1283037d128c7e8aaee5fb722c96eb481cd86d860c722d7d9485c102",
+    "type": "domain",
+    "value": "www.samba",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b0ebd438a2730217981f2274b688271a39136d8a407ce612b548374394e0a2cb": {
+    "id": "b0ebd438a2730217981f2274b688271a39136d8a407ce612b548374394e0a2cb",
+    "type": "domain",
+    "value": "CVE-2017-7494.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.624Z",
+      "updated": "2025-09-02T16:34:43.624Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5d69215d87def16e39bb7240e913eed9c3a13a2c93b2a78b3bafd179355d3799": {
+    "id": "5d69215d87def16e39bb7240e913eed9c3a13a2c93b2a78b3bafd179355d3799",
+    "type": "domain",
+    "value": "www.cobaltstrike",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "734fa87570dd75ea7081050410252b1d05ebfcc56e2cf5cbf7c467ba0c3cbec5": {
+    "id": "734fa87570dd75ea7081050410252b1d05ebfcc56e2cf5cbf7c467ba0c3cbec5",
+    "type": "domain",
+    "value": "git.kernel",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "964f6923eedb4eea27a86c0f48af76433d8f22e8932cf80aab29234e2af5b1b8": {
+    "id": "964f6923eedb4eea27a86c0f48af76433d8f22e8932cf80aab29234e2af5b1b8",
+    "type": "domain",
+    "value": "stable-queue.git",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "71777e4523c7b776959bdcdf479b2613d1c50adaf376348648d3fb0a7f521c1e": {
+    "id": "71777e4523c7b776959bdcdf479b2613d1c50adaf376348648d3fb0a7f521c1e",
+    "type": "domain",
+    "value": "-to-prevent-uaf.patch",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "780ef495af5f873e01e9e97ff7bd12c31248bb764823379773df55931ec535e4": {
+    "id": "780ef495af5f873e01e9e97ff7bd12c31248bb764823379773df55931ec535e4",
+    "type": "hash",
+    "value": "72783cf35e6c55bca84c4bb7b776c58152856fd4",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "efdfff8619845d72d8052aa0045104c4f501cd43df6dd8d110f5d221e88cc736": {
+    "id": "efdfff8619845d72d8052aa0045104c4f501cd43df6dd8d110f5d221e88cc736",
+    "type": "domain",
+    "value": "VMSA-2022-0027.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f71b992198f7d60bd85fe086f12bfed58a1d280f85a25d04393d7cdf63edc4ae": {
+    "id": "f71b992198f7d60bd85fe086f12bfed58a1d280f85a25d04393d7cdf63edc4ae",
+    "type": "domain",
+    "value": "forums.plex",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "fa519f329192b43e52baf9955f8096e2cedb50adf1df1533cc78e6a9b2312a92": {
+    "id": "fa519f329192b43e52baf9955f8096e2cedb50adf1df1533cc78e6a9b2312a92",
+    "type": "domain",
+    "value": "www.manageengine",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1107c3fed43ea0f3152c1dc9bd68c73b37c754deac41d8dd686b33904d3a6a21": {
+    "id": "1107c3fed43ea0f3152c1dc9bd68c73b37c754deac41d8dd686b33904d3a6a21",
+    "type": "domain",
+    "value": "CVE-2022-28810.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "73979886a7bb45d63d89e013dd9cc3aa016e984e1554e5513ad7cd4a45b72b72": {
+    "id": "73979886a7bb45d63d89e013dd9cc3aa016e984e1554e5513ad7cd4a45b72b72",
+    "type": "domain",
+    "value": "glpi-project.org",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e82900eb4529d709458e56da8dc7a1fab88f27e6b1beadefe3bdf3d2be4b996e": {
+    "id": "e82900eb4529d709458e56da8dc7a1fab88f27e6b1beadefe3bdf3d2be4b996e",
+    "type": "domain",
+    "value": "tracker.zkoss",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "07d3ee9d25748b1052096a506e9a7860825f3808f65696ada5ab21e1600fdac4": {
+    "id": "07d3ee9d25748b1052096a506e9a7860825f3808f65696ada5ab21e1600fdac4",
+    "type": "domain",
+    "value": "exchange.xforce",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d975af38702670599a4ddc8a5e35c88f21f5111800fc125f71dae365512b35d9": {
+    "id": "d975af38702670599a4ddc8a5e35c88f21f5111800fc125f71dae365512b35d9",
+    "type": "domain",
+    "value": "ibmcloud.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "01fad9bf90410a43408645cca105e46dcafed72bfc759788249b23a87bdc94e5": {
+    "id": "01fad9bf90410a43408645cca105e46dcafed72bfc759788249b23a87bdc94e5",
+    "type": "domain",
+    "value": "www.mitel",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5e1128a298c84ca117b913ab2269ba4cb301c3089ae7565e4eb770da3e297b2f": {
+    "id": "5e1128a298c84ca117b913ab2269ba4cb301c3089ae7565e4eb770da3e297b2f",
+    "type": "domain",
+    "value": "IQVW32.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9f39bca4e288552812ae4dabba8eb69ef1b928b0adf9ab1d7c8415098b69402a": {
+    "id": "9f39bca4e288552812ae4dabba8eb69ef1b928b0adf9ab1d7c8415098b69402a",
+    "type": "domain",
+    "value": "IQVW64.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "73106754a72295055f105335db82c23e6f04fdd907d28247f9d4b858b7a4c5dc": {
+    "id": "73106754a72295055f105335db82c23e6f04fdd907d28247f9d4b858b7a4c5dc",
+    "type": "domain",
+    "value": "www.intel",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "78e0f355252c5e9dfdec1ead5de9137c308066df5498070d94c9fc42f370a1a7": {
+    "id": "78e0f355252c5e9dfdec1ead5de9137c308066df5498070d94c9fc42f370a1a7",
+    "type": "domain",
+    "value": "intel-sa-00051.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "679c33a5e301bc8aba10f83629fa6edd68ba010fa50efa8372f7647d8ad773c3": {
+    "id": "679c33a5e301bc8aba10f83629fa6edd68ba010fa50efa8372f7647d8ad773c3",
+    "type": "domain",
+    "value": "forum.terra",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2e217b96067935ce1d505df5405f39b217bd383902003a0b0a8fc709cc48e459": {
+    "id": "2e217b96067935ce1d505df5405f39b217bd383902003a0b0a8fc709cc48e459",
+    "type": "domain",
+    "value": "-master.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5734245ed0637da352fefd868c430e6057af37eda7c14300e37388d871e07ac1": {
+    "id": "5734245ed0637da352fefd868c430e6057af37eda7c14300e37388d871e07ac1",
+    "type": "domain",
+    "value": "viewtopic.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a7696022a1056125de99eeaf3b48d6022bcd8d3fa5b2dc6f899a12fd779fb51b": {
+    "id": "a7696022a1056125de99eeaf3b48d6022bcd8d3fa5b2dc6f899a12fd779fb51b",
+    "type": "domain",
+    "value": "my.goanywhere",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d3b3d75096a53888ee25398547d193becfd3f04005621799cdb65a2cad9b01d4": {
+    "id": "d3b3d75096a53888ee25398547d193becfd3f04005621799cdb65a2cad9b01d4",
+    "type": "domain",
+    "value": "DownloadProductFiles.xhtml",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9194572d8b419a659b0f17df072f338acf3c03343eafa0593916b33fdfce08a5": {
+    "id": "9194572d8b419a659b0f17df072f338acf3c03343eafa0593916b33fdfce08a5",
+    "type": "domain",
+    "value": "cpuoct2022.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f66cbc06c80fe482bbf31a2d9a222b747e1755a64c66138bf20fa4c951820d76": {
+    "id": "f66cbc06c80fe482bbf31a2d9a222b747e1755a64c66138bf20fa4c951820d76",
+    "type": "domain",
+    "value": "support.sugarcrm",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d114b78f14c8c530d4a1d9ff7580443652b0ab9f9bf1b7f69ecc34cee476213e": {
+    "id": "d114b78f14c8c530d4a1d9ff7580443652b0ab9f9bf1b7f69ecc34cee476213e",
+    "type": "domain",
+    "value": "ASP.NET",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e5148581d5c39c11d1bec8894bbfbf4601b7ca206120446632044a9ad2ebc180": {
+    "id": "e5148581d5c39c11d1bec8894bbfbf4601b7ca206120446632044a9ad2ebc180",
+    "type": "domain",
+    "value": "cve-2022-47966.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "99c364fdddab092a511e50b7216e11b0679442f60faeecadb0939c44f908479b": {
+    "id": "99c364fdddab092a511e50b7216e11b0679442f60faeecadb0939c44f908479b",
+    "type": "domain",
+    "value": "control-webpanel.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6e184b8bef4b75bbe4eb45e3f4b6f22aff48a07b1b829f83db48189d3a0d33c3": {
+    "id": "6e184b8bef4b75bbe4eb45e3f4b6f22aff48a07b1b829f83db48189d3a0d33c3",
+    "type": "domain",
+    "value": "www.tibco",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a6f6f1a279c27e164144f491ccd5d5540480d0a3ded910613fff228414639a49": {
+    "id": "a6f6f1a279c27e164144f491ccd5d5540480d0a3ded910613fff228414639a49",
+    "type": "domain",
+    "value": "cpujan2022.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f7611dc851771ab2528f726daaa9cd7304bb521d59a0d90f72d940c12cfd70b8": {
+    "id": "f7611dc851771ab2528f726daaa9cd7304bb521d59a0d90f72d940c12cfd70b8",
+    "type": "domain",
+    "value": "linux.git",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "808ad80598ae69ed2654ef0f540a84b0e49958fff4bd2551ae3ae31bbc19fc45": {
+    "id": "808ad80598ae69ed2654ef0f540a84b0e49958fff4bd2551ae3ae31bbc19fc45",
+    "type": "hash",
+    "value": "7c03e2cda4a584cadc398e8f6641ca9988a39d52",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "68e1fd4142d7904e8f794d3239c667811b56d18c9e6d6e8d316127f8fee5ffd8": {
+    "id": "68e1fd4142d7904e8f794d3239c667811b56d18c9e6d6e8d316127f8fee5ffd8",
+    "type": "domain",
+    "value": "msrc-blog.microsoft",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8504264d268ddb03d3c0c793c4ab19813a8ae4f314a2e38bc20daf550eda0275": {
+    "id": "8504264d268ddb03d3c0c793c4ab19813a8ae4f314a2e38bc20daf550eda0275",
+    "type": "hash",
+    "value": "8404663f81d212918ff85f493649a7991209fa04",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a4ef07db06f9eb437a9d3ba5d1e95fe62b8349fd2cf51a81840ce066b6244afa": {
+    "id": "a4ef07db06f9eb437a9d3ba5d1e95fe62b8349fd2cf51a81840ce066b6244afa",
+    "type": "domain",
+    "value": "www.codeaurora",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3bc46430b4992a9f4b6d89765c80cc6cece44bb072a7ae1a4890424a325193ec": {
+    "id": "3bc46430b4992a9f4b6d89765c80cc6cece44bb072a7ae1a4890424a325193ec",
+    "type": "hash",
+    "value": "fc9bbca8f650e5f738af8806317c0a041a48ae4a",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "96b0432dd04724abcd81f16b609d01c14ff6e055ce3d8d2965da75e9ac5baa41": {
+    "id": "96b0432dd04724abcd81f16b609d01c14ff6e055ce3d8d2965da75e9ac5baa41",
+    "type": "domain",
+    "value": "attr.config",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6637ef3c2e17bbb9cc7ce85646f073dfc88640c3e9e85588da74cd67b841bc59": {
+    "id": "6637ef3c2e17bbb9cc7ce85646f073dfc88640c3e9e85588da74cd67b841bc59",
+    "type": "hash",
+    "value": "8176cced706b5e5d15887584150764894e94e02f",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "751180b1bff715b56287023311d3f30827cbe9059bfddab9978f08f62998a7ae": {
+    "id": "751180b1bff715b56287023311d3f30827cbe9059bfddab9978f08f62998a7ae",
+    "type": "domain",
+    "value": "docs.microsoft",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.625Z",
+      "updated": "2025-09-02T16:34:43.625Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2731b7e097824836ffbe1532168b4968e9d6291f3b63bec497f98b15999dfad9": {
+    "id": "2731b7e097824836ffbe1532168b4968e9d6291f3b63bec497f98b15999dfad9",
+    "type": "domain",
+    "value": "lan.asp",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f3d9d27c272b1b357388ffd8f154cceb26021134f48a40cbd6d50798aa26bf6d": {
+    "id": "f3d9d27c272b1b357388ffd8f154cceb26021134f48a40cbd6d50798aa26bf6d",
+    "type": "domain",
+    "value": "www.coresecurity",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b596468b3348e5260e7a86f326671f5e7a2d29a33e70a7e8b44daf81b30fc1f8": {
+    "id": "b596468b3348e5260e7a86f326671f5e7a2d29a33e70a7e8b44daf81b30fc1f8",
+    "type": "domain",
+    "value": "cpuapr2018.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6b352228a3bb3553f74f3e99aab26c9de22be53fec1f2e7e82c139392d62d64a": {
+    "id": "6b352228a3bb3553f74f3e99aab26c9de22be53fec1f2e7e82c139392d62d64a",
+    "type": "domain",
+    "value": "kb.netgear",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e3e563190f68abc831808b690d4fb6c9bb044592c45199b8193d5ba4efd29b45": {
+    "id": "e3e563190f68abc831808b690d4fb6c9bb044592c45199b8193d5ba4efd29b45",
+    "type": "domain",
+    "value": "www.dlink",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "6326b3a1268e07b40566476552430b24d3bbed3fdf2143ed9a03666101c06d04": {
+    "id": "6326b3a1268e07b40566476552430b24d3bbed3fdf2143ed9a03666101c06d04",
+    "type": "domain",
+    "value": "Exploit.AndroidOS",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7e30d8c9f09b91a1a73530db16b16331835951b7ddec255abd3446312946d127": {
+    "id": "7e30d8c9f09b91a1a73530db16b16331835951b7ddec255abd3446312946d127",
+    "type": "domain",
+    "value": "android.googlesource",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "41baedfa4278388bb9b5fceeec37c1d7b5fdeb42ee0be9ced14b54cd3f4437b1": {
+    "id": "41baedfa4278388bb9b5fceeec37c1d7b5fdeb42ee0be9ced14b54cd3f4437b1",
+    "type": "hash",
+    "value": "c51920c82463b240e2be0430849837d6fdc5352e",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "528509b475b05d4138ff6b0a30dfba71f53116fbb9e467de0e3da369e56da2d2": {
+    "id": "528509b475b05d4138ff6b0a30dfba71f53116fbb9e467de0e3da369e56da2d2",
+    "type": "domain",
+    "value": "www.dotcms",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3d8ac50665a6069b3bf36f29efe3ac993c8aabde0759864b5c57eba424ce8ab9": {
+    "id": "3d8ac50665a6069b3bf36f29efe3ac993c8aabde0759864b5c57eba424ce8ab9",
+    "type": "domain",
+    "value": "tanzu.vmware",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "cc5eac6a557d66d98bd1ba40e8e3a115b71d7d5a1649f6f916850a5556d0fb61": {
+    "id": "cc5eac6a557d66d98bd1ba40e8e3a115b71d7d5a1649f6f916850a5556d0fb61",
+    "type": "domain",
+    "value": "grafana.com",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "0c4ea1d841ce9400ffd3e4d17fe333ae2362a7c8852d1a2430c40728020016c4": {
+    "id": "0c4ea1d841ce9400ffd3e4d17fe333ae2362a7c8852d1a2430c40728020016c4",
+    "type": "domain",
+    "value": "Tar.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "53deb95f67ecb2ba6a843be30dec83dddc0dc5ce1c0355d9576d69a33570b47b": {
+    "id": "53deb95f67ecb2ba6a843be30dec83dddc0dc5ce1c0355d9576d69a33570b47b",
+    "type": "domain",
+    "value": "www.drupal",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d7b7e1db05af9d2b01866969375a0a28bcea5e477ad865048676867076cf4bc0": {
+    "id": "d7b7e1db05af9d2b01866969375a0a28bcea5e477ad865048676867076cf4bc0",
+    "type": "hash",
+    "value": "cde460582ff389404b5b3ccb59374e9b389de916",
+    "category": "sha1",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b82e0fc159f3f833aa6292436665cba104cafcf222fbe4e5f4bfa9f2963d309d": {
+    "id": "b82e0fc159f3f833aa6292436665cba104cafcf222fbe4e5f4bfa9f2963d309d",
+    "type": "domain",
+    "value": "pear.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "2ca593078414c876fb83d9ff4ffac32bf0f0873e16c964ac8ca5993f3aebce20": {
+    "id": "2ca593078414c876fb83d9ff4ffac32bf0f0873e16c964ac8ca5993f3aebce20",
+    "type": "domain",
+    "value": "bug.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "aab7ff4e308058203c6e8015a858af7771201b89ddea325d836ecea0b565a00e": {
+    "id": "aab7ff4e308058203c6e8015a858af7771201b89ddea325d836ecea0b565a00e",
+    "type": "domain",
+    "value": "blog.zimbra",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "01b8230c75d906923c7971fde0d06f4a16793a233c88d221c22e9b76c06748fb": {
+    "id": "01b8230c75d906923c7971fde0d06f4a16793a233c88d221c22e9b76c06748fb",
+    "type": "domain",
+    "value": "www.rarlab",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "971cf9a5a9a9bb9b3b522dd42d061f92e744be76f50e52320a88de708c701091": {
+    "id": "971cf9a5a9a9bb9b3b522dd42d061f92e744be76f50e52320a88de708c701091",
+    "type": "domain",
+    "value": "rarlinux-x32-612.tar",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1519e5101bbefb33dc93eebc1631164221e513d63f4344bfc8436d02af95be4e": {
+    "id": "1519e5101bbefb33dc93eebc1631164221e513d63f4344bfc8436d02af95be4e",
+    "type": "domain",
+    "value": "questions-for-confluence-security-advisory-2022-07-20-1142446709.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "00f63b969631c01b6f40e4894e56157ac302ab21d1f6b6f8602abdd39bd8747c": {
+    "id": "00f63b969631c01b6f40e4894e56157ac302ab21d1f6b6f8602abdd39bd8747c",
+    "type": "domain",
+    "value": "confluence-security-advisory-2022-06-02-1130377146.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "72c48a303f7a8db43e9b42dd1a7ef099b49d3fdd7727d7cb27fb70214737e9f7": {
+    "id": "72c48a303f7a8db43e9b42dd1a7ef099b49d3fdd7727d7cb27fb70214737e9f7",
+    "type": "domain",
+    "value": "Win32k.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "571ca943f0f40a3203ec0a30e97c6980b280fc3e882a0c80637e41bd6e29d751": {
+    "id": "571ca943f0f40a3203ec0a30e97c6980b280fc3e882a0c80637e41bd6e29d751",
+    "type": "domain",
+    "value": "IMJPDCT.EXE",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.626Z",
+      "updated": "2025-09-02T16:34:43.626Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b5539f49eef95d23091294b4da6465f0b26b714fcf16b0ecb1578cca16d669cb": {
+    "id": "b5539f49eef95d23091294b4da6465f0b26b714fcf16b0ecb1578cca16d669cb",
+    "type": "domain",
+    "value": "splwow64.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5030d08767a2001faa4dedbe429abb04521451fca80f760b473ce0f1ab9c5f76": {
+    "id": "5030d08767a2001faa4dedbe429abb04521451fca80f760b473ce0f1ab9c5f76",
+    "type": "domain",
+    "value": "Array.pop",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a56e8a6ef9688cee156da48f76924977fa1fbb8deb5d661e9e23ad41bb4f776b": {
+    "id": "a56e8a6ef9688cee156da48f76924977fa1fbb8deb5d661e9e23ad41bb4f776b",
+    "type": "domain",
+    "value": "U.motion",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "5ab4491b3f0622e6bba92ffebe1a4c95e3af6b557e78ae6e08ebe4a1b0603127": {
+    "id": "5ab4491b3f0622e6bba92ffebe1a4c95e3af6b557e78ae6e08ebe4a1b0603127",
+    "type": "domain",
+    "value": "stainfo.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "0bd5943da7c630f7a77b567d2aef392e8843fc062a68b53dcad7137395031724": {
+    "id": "0bd5943da7c630f7a77b567d2aef392e8843fc062a68b53dcad7137395031724",
+    "type": "domain",
+    "value": "CheckboxWeb.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f4c145ce0d0209807a100a1a1f1364de6a09f44472c3dd86a92ec1e33cf9054a": {
+    "id": "f4c145ce0d0209807a100a1a1f1364de6a09f44472c3dd86a92ec1e33cf9054a",
+    "type": "domain",
+    "value": "Telerik.Web",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9bf0241a078642b4b5568f4918d68bcf49006b6b64432564f78ff9205ec6a97d": {
+    "id": "9bf0241a078642b4b5568f4918d68bcf49006b6b64432564f78ff9205ec6a97d",
+    "type": "domain",
+    "value": "http.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.627Z",
+      "updated": "2025-09-02T16:34:43.627Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a7b50b33c550ffd7bcf23b56c718bf00e7e7801ebdd795ea1c35b7908b162699": {
+    "id": "a7b50b33c550ffd7bcf23b56c718bf00e7e7801ebdd795ea1c35b7908b162699",
+    "type": "domain",
+    "value": "mshtml.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1af7c1a5b5155bbef8c32c7b10d8a572a21be44ba2afd64c4c7e317218791aa0": {
+    "id": "1af7c1a5b5155bbef8c32c7b10d8a572a21be44ba2afd64c4c7e317218791aa0",
+    "type": "domain",
+    "value": "win32k.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "e8e999e97be3df13586109f752501f866ef1c9ff7ec32e33a4445c9bc98da7fb": {
+    "id": "e8e999e97be3df13586109f752501f866ef1c9ff7ec32e33a4445c9bc98da7fb",
+    "type": "domain",
+    "value": "com.sun",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9bc486a76df14d8188d7a464d89844dda7632170b7e42bb060e08238c3621315": {
+    "id": "9bc486a76df14d8188d7a464d89844dda7632170b7e42bb060e08238c3621315",
+    "type": "domain",
+    "value": "org.glassfish",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f94b559031671af43233ba5c624f3c3ca0ebc832828b4d6db40bc762165b1ad9": {
+    "id": "f94b559031671af43233ba5c624f3c3ca0ebc832828b4d6db40bc762165b1ad9",
+    "type": "domain",
+    "value": "afd.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "437957885eda174b355f9e39353afc62d7a8df0f485c8a698345bb993b31676f": {
+    "id": "437957885eda174b355f9e39353afc62d7a8df0f485c8a698345bb993b31676f",
+    "type": "domain",
+    "value": "command.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "7c2c6a3c7be9521a261ef620cf92be1cefb37be08d832d35534095e99c68ab82": {
+    "id": "7c2c6a3c7be9521a261ef620cf92be1cefb37be08d832d35534095e99c68ab82",
+    "type": "ip",
+    "value": "10.0.0.50",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "b93bfb34f1ec6a87cc17c75fc1789d9ea73a544e3960e3d96c436928ed6e33b0": {
+    "id": "b93bfb34f1ec6a87cc17c75fc1789d9ea73a544e3960e3d96c436928ed6e33b0",
+    "type": "domain",
+    "value": "dnslookup.cgi",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "c6bcd6305f4c15f9d5398a0ddc2700b27d5c965fb9a4d9a890a863ff3d986377": {
+    "id": "c6bcd6305f4c15f9d5398a0ddc2700b27d5c965fb9a4d9a890a863ff3d986377",
+    "type": "domain",
+    "value": "OleAut32.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "26a93d14d9f615b87b98adcc1c7a04bd0580be2c5822893432f56bd062cdc7b1": {
+    "id": "26a93d14d9f615b87b98adcc1c7a04bd0580be2c5822893432f56bd062cdc7b1",
+    "type": "domain",
+    "value": "parserLib.pas",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a7223305114879fa17004c77d2eac9db588d7695692f0d8eef94b1b3ab116e2d": {
+    "id": "a7223305114879fa17004c77d2eac9db588d7695692f0d8eef94b1b3ab116e2d",
+    "type": "domain",
+    "value": "base.rb",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.628Z",
+      "updated": "2025-09-02T16:34:43.628Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "f5a2fc1eb39acfa943659d39fdf981e5650c32387b2168413ebb6062c26a26f8": {
+    "id": "f5a2fc1eb39acfa943659d39fdf981e5650c32387b2168413ebb6062c26a26f8",
+    "type": "domain",
+    "value": "ATMFD.DLL",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d9c19b50c1bfee80de2ad5b575a7d42c60958627c3a28a8ef621d788ce4d4ca6": {
+    "id": "d9c19b50c1bfee80de2ad5b575a7d42c60958627c3a28a8ef621d788ce4d4ca6",
+    "type": "domain",
+    "value": "NDProxy.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "192c9e2d8948152c45c9d548216265ad80ce0006f139e0525efd3bbe38031172": {
+    "id": "192c9e2d8948152c45c9d548216265ad80ce0006f139e0525efd3bbe38031172",
+    "type": "domain",
+    "value": "acroform.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "429d66576ec729189924abfbe24b135b572e0e0c2c18a8f66a1aaf2e4590f9ec": {
+    "id": "429d66576ec729189924abfbe24b135b572e0e0c2c18a8f66a1aaf2e4590f9ec",
+    "type": "domain",
+    "value": "MSCOMCTL.OCX",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "4ada8cff1471bc0d2905776d8edd645b49f2615618e25179fce1a2bb09404b0e": {
+    "id": "4ada8cff1471bc0d2905776d8edd645b49f2615618e25179fce1a2bb09404b0e",
+    "type": "domain",
+    "value": "VBoxDrv.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "ff7003e8dd8f32252c0b68a017fffc120a6c4df696fa5d76b03d1cadaec58989": {
+    "id": "ff7003e8dd8f32252c0b68a017fffc120a6c4df696fa5d76b03d1cadaec58989",
+    "type": "domain",
+    "value": "smss.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.629Z",
+      "updated": "2025-09-02T16:34:43.629Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a43ba5578aec3c12b7add50999f0bbeb836c959e5e95f42a42c3c39598ee5045": {
+    "id": "a43ba5578aec3c12b7add50999f0bbeb836c959e5e95f42a42c3c39598ee5045",
+    "type": "domain",
+    "value": "com.adobe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "9126391e7ac62c9248aad539142cc2caa02af4fa19a2c35cefba6353336a1563": {
+    "id": "9126391e7ac62c9248aad539142cc2caa02af4fa19a2c35cefba6353336a1563",
+    "type": "domain",
+    "value": "tvsdk.mediacore",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "99dbf5ec2bae416d16f06420ff93aeb0aa375f495ba4c80cc511dba201635ade": {
+    "id": "99dbf5ec2bae416d16f06420ff93aeb0aa375f495ba4c80cc511dba201635ade",
+    "type": "domain",
+    "value": "eval-stdin.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "3f090d75a46c82fb575bb88e69831f058fbee005c0983da245b15024c3706b0e": {
+    "id": "3f090d75a46c82fb575bb88e69831f058fbee005c0983da245b15024c3706b0e",
+    "type": "domain",
+    "value": "HTTP.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "31e2d9bb70f39729f986150eef06bdc2fffd9a631f2c8a7902a2febaa5a7a077": {
+    "id": "31e2d9bb70f39729f986150eef06bdc2fffd9a631f2c8a7902a2febaa5a7a077",
+    "type": "ip",
+    "value": "2.2.3.1",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "726d239adcc3c724b88451d05c607436c8f4ca9830df1f8b5bd05aa382e8ee4b": {
+    "id": "726d239adcc3c724b88451d05c607436c8f4ca9830df1f8b5bd05aa382e8ee4b",
+    "type": "domain",
+    "value": "Node.JS",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "d631ea95e40d4eebfb6bad61bf5b82ac349774603739e82e35ea652c74b03ecc": {
+    "id": "d631ea95e40d4eebfb6bad61bf5b82ac349774603739e82e35ea652c74b03ecc",
+    "type": "domain",
+    "value": "wmProgressstat.html",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.630Z",
+      "updated": "2025-09-02T16:34:43.630Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1d2d2f31929c8a0fd1b37ef476050ac691b1af06dfd39440789b915c429026bb": {
+    "id": "1d2d2f31929c8a0fd1b37ef476050ac691b1af06dfd39440789b915c429026bb",
+    "type": "domain",
+    "value": "docker-credential-wincred.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.631Z",
+      "updated": "2025-09-02T16:34:43.631Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "308a81e7580932d21bc6e4e6df12478cee11528bd4d929e6e331fdb0d9799d4e": {
+    "id": "308a81e7580932d21bc6e4e6df12478cee11528bd4d929e6e331fdb0d9799d4e",
+    "type": "domain",
+    "value": "JSON.stringify",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.631Z",
+      "updated": "2025-09-02T16:34:43.631Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "646a20205a4660c6b6698838f5624b42faaae7795eda941ba5fdb46e348c3d8d": {
+    "id": "646a20205a4660c6b6698838f5624b42faaae7795eda941ba5fdb46e348c3d8d",
+    "type": "domain",
+    "value": "ws2ifsl.sys",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a480e08e47a4cfaee8cc711f02b66ce15b4b53afb758ae73eff61c174ec51739": {
+    "id": "a480e08e47a4cfaee8cc711f02b66ce15b4b53afb758ae73eff61c174ec51739",
+    "type": "domain",
+    "value": "Crypt32.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "8d62362bfdc4b44d8c5aed1689ab72398be170a611d98fd6f1b19322bedef349": {
+    "id": "8d62362bfdc4b44d8c5aed1689ab72398be170a611d98fd6f1b19322bedef349",
+    "type": "domain",
+    "value": "w3wp.exe",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "1dbecf3dc325ef769fa4bb60e201fd51b1d55cbfa1c7574f32a3b454132cd026": {
+    "id": "1dbecf3dc325ef769fa4bb60e201fd51b1d55cbfa1c7574f32a3b454132cd026",
+    "type": "domain",
+    "value": "ajaxAddTemplate.php",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "820762f97b0707ece300b0ca40c269a49ce34d2d7374b5e755ee7a3436bab22b": {
+    "id": "820762f97b0707ece300b0ca40c269a49ce34d2d7374b5e755ee7a3436bab22b",
+    "type": "domain",
+    "value": "UI.dll",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  },
+  "a6f3fb14b1bb86c0e8aa0fdbbe4778c1702725266e1708bc9192d7270f60c430": {
+    "id": "a6f3fb14b1bb86c0e8aa0fdbbe4778c1702725266e1708bc9192d7270f60c430",
+    "type": "domain",
+    "value": "UI.DialogParametersEncryptionKey",
+    "category": "generic",
+    "metadata": {
+      "source": "CISA Known Exploited Vulnerabilities",
+      "confidence": "high",
+      "extraction_method": "pattern_match",
+      "created": "2025-09-02T16:34:43.632Z",
+      "updated": "2025-09-02T16:34:43.632Z",
+      "sources": [
+        "CISA Known Exploited Vulnerabilities"
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+version: '3.8'
+
+services:
+  dolon-app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_NAME=dolon_threat_intel
+      - DB_USER=dolon
+      - DB_PASSWORD=${DB_PASSWORD}
+      - MACHINE_ID=${MACHINE_ID}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+    networks:
+      - dolon-network
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: dolon_threat_intel
+      POSTGRES_USER: dolon
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/backups:/backups
+    ports:
+      - "5432:5432"
+    networks:
+      - dolon-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dolon -d dolon_threat_intel"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - dolon-network
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+
+  dolon-sync:
+    build: .
+    environment:
+      - NODE_ENV=production
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_NAME=dolon_threat_intel
+      - DB_USER=dolon
+      - DB_PASSWORD=${DB_PASSWORD}
+      - MACHINE_ID=${MACHINE_ID}
+      - SYNC_ENABLED=true
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+      - ~/.ssh:/root/.ssh:ro
+    networks:
+      - dolon-network
+    restart: unless-stopped
+    command: npm run sync:daemon
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  dolon-network:
+    driver: bridge

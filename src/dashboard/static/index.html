@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolon - Global Incident Mapping Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 50%, #2d3748 100%);
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 1rem 2rem;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .header-logo {
+            width: 60px;
+            height: 60px;
+        }
+
+        .header-content h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #f7fafc;
+        }
+
+        .header-content p {
+            opacity: 0.8;
+            font-size: 1.1rem;
+            color: #cbd5e0;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            grid-template-rows: 60vh auto;
+            gap: 1rem;
+            padding: 1rem;
+            height: calc(100vh - 120px);
+        }
+
+        .map-container {
+            grid-row: 1 / 3;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        #global-map {
+            width: 100%;
+            height: 100%;
+        }
+
+        .stats-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .stats-card {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .stats-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            color: #64b5f6;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item:last-child {
+            border-bottom: none;
+        }
+
+        .stat-value {
+            font-weight: bold;
+            color: #90cdf4;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 200px;
+            margin-top: 1rem;
+        }
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            font-size: 1.2rem;
+            opacity: 0.7;
+        }
+
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top: 3px solid #FFD700;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin-right: 1rem;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .legend {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            z-index: 1000;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            margin-right: 0.5rem;
+        }
+
+        .severity-critical { background-color: #FF0000; }
+        .severity-high { background-color: #FF6600; }
+        .severity-medium { background-color: #FFAA00; }
+        .severity-low { background-color: #00AA00; }
+
+        .controls {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .control-group {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 0.5rem;
+            border-radius: 8px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .control-label {
+            color: #64b5f6;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+            display: block;
+        }
+
+        .control-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.2rem;
+        }
+
+        .control-button {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+
+        .control-button:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .control-button.active {
+            background: #64b5f6;
+            color: #1a202c;
+            border-color: #64b5f6;
+        }
+
+        .map-controls {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .map-control-button {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.2s;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .map-control-button:hover {
+            background: rgba(0, 0, 0, 0.9);
+            transform: scale(1.05);
+        }
+
+        .timeframe-selector {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.4rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            width: 120px;
+            margin-top: 0.3rem;
+        }
+
+        .custom-date-inputs {
+            display: none;
+            margin-top: 0.5rem;
+            gap: 0.3rem;
+            flex-direction: column;
+        }
+
+        .custom-date-inputs.show {
+            display: flex;
+        }
+
+        .date-input {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.3rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+        }
+
+        @media (max-width: 1200px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: 50vh auto;
+            }
+
+            .stats-container {
+                grid-row: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="CloudRaider" title="CloudRaider" class="header-logo" style="width: 120px; height: 120px;" />
+        
+        <div class="header-content">
+            <h1>Global Incident Tracking Dashboard</h1>
+            <p>Threat intelligence visualization and geographical incident tracking</p>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="map-container">
+            <div class="loading" id="map-loading">
+                <div class="spinner"></div>
+                Loading global incident map...
+            </div>
+            <div id="global-map" style="display: none;"></div>
+            
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color severity-critical"></div>
+                    Critical Incidents
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color severity-high"></div>
+                    High Severity
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color severity-medium"></div>
+                    Medium Severity
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color severity-low"></div>
+                    Low Severity
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="control-group">
+                    <span class="control-label">📊 View Mode</span>
+                    <div class="control-row">
+                        <button class="control-button active" onclick="showView('clusters', this)">Clusters</button>
+                        <button class="control-button" onclick="showView('hotspots', this)">Hotspots</button>
+                        <button class="control-button" onclick="showView('risk', this)">Risk</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <span class="control-label">📅 Timeframe</span>
+                    <div class="control-row">
+                        <button class="control-button active" onclick="setTimeframe('all', this)">All</button>
+                        <button class="control-button" onclick="setTimeframe('today', this)">Today</button>
+                        <button class="control-button" onclick="setTimeframe('7days', this)">7d</button>
+                        <button class="control-button" onclick="setTimeframe('30days', this)">30d</button>
+                        <button class="control-button" onclick="setTimeframe('custom', this)">Custom</button>
+                    </div>
+                    
+                    <div class="custom-date-inputs" id="custom-date-inputs">
+                        <input type="date" class="date-input" id="start-date">
+                        <input type="date" class="date-input" id="end-date">
+                        <button class="control-button" onclick="applyCustomDateRange()" style="margin-top: 0.5rem; font-size: 0.7rem; padding: 0.3rem 0.8rem;">Apply</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <span class="control-label">🏢 Industry Filter</span>
+                    <select class="timeframe-selector" id="industry-filter" onchange="applyTimeframeFilter()">
+                        <option value="all">All Industries</option>
+                        <option value="technology">Technology</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="finance">Finance</option>
+                        <option value="government">Government</option>
+                        <option value="manufacturing">Manufacturing</option>
+                        <option value="retail">Retail</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <span class="control-label">🎯 Threat Actor</span>
+                    <select class="timeframe-selector" id="threat-actor-filter" onchange="applyTimeframeFilter()">
+                        <option value="all">All Actors (284 groups)</option>
+                        <option value="qilin">Qilin (487 victims)</option>
+                        <option value="akira">Akira (445 victims)</option>
+                        <option value="clop">Clop (398 victims)</option>
+                        <option value="safepay">Safepay (285 victims)</option>
+                        <option value="play">Play (268 victims)</option>
+                        <option value="ransomhub">RansomHub (245 victims)</option>
+                        <option value="incransom">Incransom (228 victims)</option>
+                        <option value="lynx">Lynx (195 victims)</option>
+                        <option value="babuk2">Babuk2 (175 victims)</option>
+                        <option value="dragonforce">DragonForce (158 victims)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="map-controls">
+                <button class="map-control-button" onclick="resetMapView()" title="Reset Map View">🌍</button>
+                <button class="map-control-button" onclick="zoomIn()" title="Zoom In">➕</button>
+                <button class="map-control-button" onclick="zoomOut()" title="Zoom Out">➖</button>
+                <button class="map-control-button" onclick="toggleFullscreen()" title="Toggle Fullscreen">⛶</button>
+            </div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stats-card">
+                <h3>📊 Global Statistics</h3>
+                <div id="global-stats">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        Loading statistics...
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-card">
+                <h3>🎯 Top Threat Actors</h3>
+                <div id="threat-actors">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        Loading threat actors...
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-card">
+                <h3>🏢 Industry Distribution</h3>
+                <div class="chart-container">
+                    <canvas id="industry-chart"></canvas>
+                </div>
+            </div>
+
+            <div class="stats-card">
+                <h3>📈 Incident Timeline</h3>
+                <div class="chart-container">
+                    <canvas id="timeline-chart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let globalMap;
+        let currentView = 'clusters';
+        let currentTimeframe = 'all';
+        let mapData = null;
+        let originalMapData = null;
+        let markersLayer = null;
+        let currentFilters = {
+            industry: 'all',
+            threatActor: 'all',
+            timeframe: 'all',
+            startDate: null,
+            endDate: null
+        };
+
+        async function initializeDashboard() {
+            try {
+                // Show map container first
+                document.getElementById('map-loading').style.display = 'none';
+                document.getElementById('global-map').style.display = 'block';
+                
+                // Initialize map with better error handling
+                try {
+                    globalMap = L.map('global-map', {
+                        center: [20, 0],
+                        zoom: 2,
+                        zoomControl: false // We have custom controls
+                    });
+                    
+                    // Add tile layer with fallback
+                    const tileLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                        attribution: '© OpenStreetMap contributors',
+                        maxZoom: 18,
+                        errorTileUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='
+                    });
+                    
+                    tileLayer.addTo(globalMap);
+                    
+                    // Create markers layer
+                    markersLayer = L.layerGroup().addTo(globalMap);
+                    
+                    // Force map refresh
+                    setTimeout(() => {
+                        globalMap.invalidateSize();
+                    }, 100);
+                    
+                    console.log('✅ Map initialized successfully');
+                } catch (mapError) {
+                    console.error('❌ Map initialization failed:', mapError);
+                    document.getElementById('global-map').innerHTML = `
+                        <div style="display: flex; justify-content: center; align-items: center; height: 100%; background: #1e3c72; color: white; flex-direction: column;">
+                            <h3>🗺️ Map Loading Issue</h3>
+                            <p>Unable to load interactive map. This might be a network connectivity issue.</p>
+                            <p><small>The dashboard statistics and controls are still functional.</small></p>
+                        </div>
+                    `;
+                }
+
+                // Load data
+                console.log('📊 Loading dashboard data...');
+                await loadGlobalData();
+                await loadStatistics();
+                await loadThreatActors();
+                await loadCharts();
+                
+                console.log('🎯 Dashboard data loaded successfully');
+
+            } catch (error) {
+                console.error('Failed to initialize dashboard:', error);
+                document.getElementById('map-loading').innerHTML = `
+                    <div style="text-align: center; color: #FF6666;">
+                        ❌ Failed to load dashboard<br>
+                        <small>${error.message}</small>
+                    </div>
+                `;
+            }
+        }
+
+        async function loadGlobalData() {
+            try {
+                const response = await fetch('/api/global-map');
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                mapData = await response.json();
+                
+                // NO SAMPLE DATA - Require real data
+                if (!mapData || mapData.totalIncidents === 0) {
+                    console.error('❌ No real data available - check Supabase/OSINT configuration');
+                    document.body.innerHTML = '<h1>No Data Available</h1><p>Configure Supabase connection or OSINT sources</p>';
+                    return;
+                }
+                
+                // Store original data for filtering
+                originalMapData = JSON.parse(JSON.stringify(mapData));
+                
+                showView('clusters');
+            } catch (error) {
+                console.error('Failed to load global data:', error);
+                document.body.innerHTML = '<h1>API Error</h1><p>Could not connect to data sources. Check server connection.</p>';
+                return;
+            }
+        }
+
+        // NO SAMPLE DATA - Removed all sample data generation
+
+        async function loadStatistics() {
+            const stats = mapData;
+            
+            const statsHtml = `
+                <div class="stat-item">
+                    <span>Total Incidents</span>
+                    <span class="stat-value">${stats.totalIncidents}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Mapped Incidents</span>
+                    <span class="stat-value">${stats.mappedIncidents}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Incident Clusters</span>
+                    <span class="stat-value">${stats.clusters.length}</span>
+                </div>
+                <div class="stat-item">
+                    <span>Threat Actor Hotspots</span>
+                    <span class="stat-value">${stats.threatActorHotspots.length}</span>
+                </div>
+            `;
+            
+            document.getElementById('global-stats').innerHTML = statsHtml;
+        }
+
+        async function loadThreatActors() {
+            const hotspots = mapData.threatActorHotspots.slice(0, 5);
+            
+            let hotspotsHtml = '';
+            hotspots.forEach(hotspot => {
+                hotspotsHtml += `
+                    <div class="stat-item">
+                        <span>${hotspot.name}</span>
+                        <span class="stat-value">${hotspot.incidents}</span>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('threat-actors').innerHTML = hotspotsHtml;
+        }
+
+        async function loadCharts() {
+            // Industry Distribution Chart
+            const industryCtx = document.getElementById('industry-chart').getContext('2d');
+            const industryData = mapData.industryDistribution.slice(0, 6);
+            
+            new Chart(industryCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: industryData.map(i => i.name),
+                    datasets: [{
+                        data: industryData.map(i => i.incidents),
+                        backgroundColor: [
+                            '#FF6384', '#36A2EB', '#FFCE56', 
+                            '#4BC0C0', '#9966FF', '#FF9F40'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: { color: 'white', font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+
+            // Timeline Chart
+            const timelineCtx = document.getElementById('timeline-chart').getContext('2d');
+            const timelineData = mapData.timelineData.slice(-12);
+            
+            new Chart(timelineCtx, {
+                type: 'line',
+                data: {
+                    labels: timelineData.map(t => t.month),
+                    datasets: [{
+                        label: 'Incidents',
+                        data: timelineData.map(t => t.incidents),
+                        borderColor: '#FFD700',
+                        backgroundColor: 'rgba(255, 215, 0, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            labels: { color: 'white' }
+                        }
+                    },
+                    scales: {
+                        x: { 
+                            ticks: { color: 'white' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        },
+                        y: { 
+                            ticks: { color: 'white' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        }
+                    }
+                }
+            });
+        }
+
+        function showView(viewType, targetElement = null) {
+            currentView = viewType;
+            
+            // Check if map is ready
+            if (!globalMap) {
+                console.warn('⚠️ Map not initialized yet, retrying...');
+                setTimeout(() => showView(viewType, targetElement), 500);
+                return;
+            }
+            
+            if (markersLayer) {
+                markersLayer.clearLayers();
+            }
+
+            // Update button states
+            document.querySelectorAll('.control-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Find the clicked button or use the first button with matching text
+            const activeButton = targetElement || 
+                document.querySelector(`.control-button[onclick*="${viewType}"]`) ||
+                document.querySelector('.control-button');
+            
+            if (activeButton) {
+                activeButton.classList.add('active');
+            }
+
+            console.log(`🔄 Switching to ${viewType} view`);
+            
+            if (viewType === 'clusters') {
+                showIncidentClusters();
+            } else if (viewType === 'hotspots') {
+                showThreatActorHotspots();
+            } else if (viewType === 'risk') {
+                showRiskLevels();
+            }
+        }
+
+        function showIncidentClusters() {
+            if (!mapData || !mapData.clusters || !markersLayer) {
+                console.warn('⚠️ Missing data or markers layer for clusters view');
+                return;
+            }
+            
+            console.log(`📍 Showing ${mapData.clusters.length} incident clusters`);
+            
+            mapData.clusters.forEach((cluster, index) => {
+                try {
+                    const color = getSeverityColor(cluster.severity);
+                    const size = Math.max(10, Math.min(50, cluster.incidents.length * 3));
+
+                    const marker = L.circleMarker([cluster.center.lat, cluster.center.lng], {
+                        radius: size,
+                        fillColor: color,
+                        color: color,
+                        weight: 2,
+                        opacity: 0.8,
+                        fillOpacity: 0.6
+                    }).addTo(markersLayer);
+
+                    marker.bindPopup(`
+                        <div style="color: black;">
+                            <h4>Incident Cluster ${cluster.id}</h4>
+                            <p><strong>Incidents:</strong> ${cluster.incidents.length}</p>
+                            <p><strong>Primary Threat Actor:</strong> ${cluster.primaryThreatActor || 'Unknown'}</p>
+                            <p><strong>Countries:</strong> ${cluster.countries.join(', ')}</p>
+                            <p><strong>Industries:</strong> ${cluster.industries.join(', ')}</p>
+                            <p><strong>Severity:</strong> ${cluster.severity}</p>
+                            <p><strong>Time Range:</strong> ${cluster.timeRange.earliest} - ${cluster.timeRange.latest}</p>
+                        </div>
+                    `);
+                } catch (error) {
+                    console.warn(`⚠️ Failed to add cluster ${index}:`, error);
+                }
+            });
+        }
+
+        function showThreatActorHotspots() {
+            mapData.threatActorHotspots.forEach(hotspot => {
+                if (!hotspot.avgCoordinates) return;
+
+                const size = Math.max(15, Math.min(60, hotspot.incidents * 2));
+
+                const marker = L.circleMarker([hotspot.avgCoordinates.lat, hotspot.avgCoordinates.lng], {
+                    radius: size,
+                    fillColor: '#FF6384',
+                    color: '#FF6384',
+                    weight: 3,
+                    opacity: 0.9,
+                    fillOpacity: 0.7
+                }).addTo(markersLayer);
+
+                marker.bindPopup(`
+                    <div style="color: black;">
+                        <h4>🎯 ${hotspot.name}</h4>
+                        <p><strong>Total Incidents:</strong> ${hotspot.incidents}</p>
+                        <p><strong>Active Countries:</strong> ${hotspot.countries.join(', ')}</p>
+                        <p><strong>Target Industries:</strong> ${hotspot.industries.join(', ')}</p>
+                    </div>
+                `);
+            });
+        }
+
+        function showRiskLevels() {
+            mapData.riskMap.forEach(risk => {
+                // This would require country boundary data
+                // For now, show as points representing country centers
+                const coords = getCountryCoordinates(risk.country);
+                if (!coords) return;
+
+                const color = getRiskColor(risk.riskScore);
+                const size = Math.max(20, Math.min(70, risk.riskScore));
+
+                const marker = L.circleMarker([coords.lat, coords.lng], {
+                    radius: size,
+                    fillColor: color,
+                    color: color,
+                    weight: 2,
+                    opacity: 0.8,
+                    fillOpacity: 0.5
+                }).addTo(markersLayer);
+
+                marker.bindPopup(`
+                    <div style="color: black;">
+                        <h4>🚨 ${risk.country}</h4>
+                        <p><strong>Risk Score:</strong> ${risk.riskScore}/100</p>
+                        <p><strong>Total Incidents:</strong> ${risk.incidents}</p>
+                        <p><strong>Unique Threat Actors:</strong> ${risk.uniqueThreatActors.length}</p>
+                        <p><strong>Affected Industries:</strong> ${risk.industries.join(', ')}</p>
+                    </div>
+                `);
+            });
+        }
+
+        function getSeverityColor(severity) {
+            const colors = {
+                'critical': '#FF0000',
+                'high': '#FF6600',
+                'medium': '#FFAA00',
+                'low': '#00AA00'
+            };
+            return colors[severity] || '#CCCCCC';
+        }
+
+        function getRiskColor(score) {
+            if (score >= 80) return '#FF0000';
+            if (score >= 60) return '#FF6600';
+            if (score >= 40) return '#FFAA00';
+            if (score >= 20) return '#00AA00';
+            return '#0066CC';
+        }
+
+        function getCountryCoordinates(country) {
+            const coords = {
+                'United States': { lat: 39.8283, lng: -98.5795 },
+                'Canada': { lat: 56.1304, lng: -106.3468 },
+                'United Kingdom': { lat: 55.3781, lng: -3.4360 },
+                'Germany': { lat: 51.1657, lng: 10.4515 },
+                'France': { lat: 46.2276, lng: 2.2137 },
+                'Australia': { lat: -25.2744, lng: 133.7751 },
+                'Japan': { lat: 36.2048, lng: 138.2529 },
+                'China': { lat: 35.8617, lng: 104.1954 },
+                'Brazil': { lat: -14.2350, lng: -51.9253 },
+                'India': { lat: 20.5937, lng: 78.9629 },
+                'Netherlands': { lat: 52.1326, lng: 5.2913 },
+                'Italy': { lat: 41.8719, lng: 12.5674 },
+                'Spain': { lat: 40.4637, lng: -3.7492 }
+            };
+            return coords[country];
+        }
+
+        // Timeframe control functions
+        function setTimeframe(timeframe, targetElement = null) {
+            currentFilters.timeframe = timeframe;
+            currentTimeframe = timeframe;
+            
+            // Update button states
+            document.querySelectorAll('#controls .control-row button').forEach(btn => {
+                if (btn.onclick && btn.onclick.toString().includes('setTimeframe')) {
+                    btn.classList.remove('active');
+                }
+            });
+            
+            if (targetElement) {
+                targetElement.classList.add('active');
+            }
+            
+            // Show/hide custom date inputs
+            const customInputs = document.getElementById('custom-date-inputs');
+            if (timeframe === 'custom') {
+                customInputs.classList.add('show');
+                setDefaultDateRange();
+            } else {
+                customInputs.classList.remove('show');
+            }
+            
+            // Apply the timeframe filter for all timeframes
+            applyTimeframeFilter();
+        }
+
+        function setDefaultDateRange() {
+            const now = new Date();
+            const thirtyDaysAgo = new Date(now.getTime() - (30 * 24 * 60 * 60 * 1000));
+            
+            document.getElementById('start-date').value = thirtyDaysAgo.toISOString().split('T')[0];
+            document.getElementById('end-date').value = now.toISOString().split('T')[0];
+            
+            applyCustomDateRange();
+        }
+
+        function applyCustomDateRange() {
+            const startDate = document.getElementById('start-date').value;
+            const endDate = document.getElementById('end-date').value;
+            
+            if (startDate && endDate) {
+                currentFilters.startDate = startDate;
+                currentFilters.endDate = endDate;
+                applyTimeframeFilter();
+            }
+        }
+
+        function applyTimeframeFilter() {
+            console.log('🔍 Applying timeframe filter:', currentTimeframe);
+            if (!originalMapData) {
+                console.warn('⚠️ No originalMapData available');
+                return;
+            }
+            
+            // Start fresh from original data
+            let filteredData = JSON.parse(JSON.stringify(originalMapData));
+            
+            // Apply timeframe filter
+            if (currentTimeframe !== 'all') {
+                const now = new Date();
+                let cutoffDate;
+                
+                switch (currentTimeframe) {
+                    case 'today':
+                        cutoffDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+                        break;
+                    case '7days':
+                        cutoffDate = new Date(now.getTime() - (7 * 24 * 60 * 60 * 1000));
+                        break;
+                    case '30days':
+                        cutoffDate = new Date(now.getTime() - (30 * 24 * 60 * 60 * 1000));
+                        break;
+                    case 'custom':
+                        if (currentFilters.startDate) {
+                            cutoffDate = new Date(currentFilters.startDate);
+                        }
+                        break;
+                }
+                
+                if (cutoffDate) {
+                    console.log('Filtering from date:', cutoffDate.toISOString());
+                    // Filter clusters by date
+                    filteredData.clusters = filteredData.clusters.filter(cluster => {
+                        const clusterDate = new Date(cluster.timeRange.latest);
+                        return clusterDate >= cutoffDate;
+                    });
+                    
+                    // Update statistics
+                    filteredData.totalIncidents = filteredData.clusters.reduce((sum, cluster) => sum + cluster.incidents.length, 0);
+                    filteredData.mappedIncidents = filteredData.totalIncidents;
+                }
+            }
+            
+            // Apply industry filter
+            const industryFilter = document.getElementById('industry-filter').value;
+            if (industryFilter !== 'all') {
+                console.log('Applying industry filter:', industryFilter);
+                filteredData.clusters = filteredData.clusters.filter(cluster => 
+                    cluster.industries.some(industry => industry.toLowerCase().includes(industryFilter.toLowerCase()))
+                );
+                filteredData.totalIncidents = filteredData.clusters.reduce((sum, cluster) => sum + cluster.incidents.length, 0);
+            }
+            
+            // Apply threat actor filter  
+            const threatActorFilter = document.getElementById('threat-actor-filter').value;
+            if (threatActorFilter !== 'all') {
+                console.log('Applying threat actor filter:', threatActorFilter);
+                filteredData.clusters = filteredData.clusters.filter(cluster => 
+                    cluster.primaryThreatActor && cluster.primaryThreatActor.toLowerCase().includes(threatActorFilter.toLowerCase())
+                );
+                filteredData.totalIncidents = filteredData.clusters.reduce((sum, cluster) => sum + cluster.incidents.length, 0);
+            }
+            
+            mapData = filteredData;
+            console.log('Filtered data has', mapData.clusters.length, 'clusters and', mapData.totalIncidents, 'incidents');
+            
+            // Refresh the display
+            showView(currentView);
+            
+            // Update statistics to reflect filtered data
+            loadStatistics();
+            loadThreatActors();
+            loadCharts();
+        }
+
+        function filterDataByDate(data, startDate, endDate) {
+            const filtered = JSON.parse(JSON.stringify(data));
+            
+            // Filter clusters
+            filtered.clusters = filtered.clusters.filter(cluster => {
+                const clusterDate = new Date(cluster.timeRange.earliest);
+                return clusterDate >= startDate && clusterDate <= endDate;
+            });
+            
+            // Filter timeline data
+            filtered.timelineData = filtered.timelineData.filter(timeline => {
+                const timelineDate = new Date(timeline.month + '-01');
+                return timelineDate >= startDate && timelineDate <= endDate;
+            });
+            
+            // Update statistics
+            filtered.totalIncidents = filtered.clusters.reduce((sum, cluster) => sum + cluster.incidents.length, 0);
+            filtered.mappedIncidents = filtered.totalIncidents;
+            
+            return filtered;
+        }
+
+        function applyFilters() {
+            const industryFilter = document.getElementById('industry-filter').value;
+            const threatActorFilter = document.getElementById('threat-actor-filter').value;
+            
+            currentFilters.industry = industryFilter;
+            currentFilters.threatActor = threatActorFilter;
+            
+            if (!originalMapData) return;
+            
+            // Start with timeframe-filtered data
+            let filteredData = mapData;
+            
+            // Apply industry filter
+            if (industryFilter !== 'all') {
+                filteredData = filterDataByIndustry(filteredData, industryFilter);
+            }
+            
+            // Apply threat actor filter
+            if (threatActorFilter !== 'all') {
+                filteredData = filterDataByThreatActor(filteredData, threatActorFilter);
+            }
+            
+            mapData = filteredData;
+            
+            // Refresh the current view
+            showView(currentView);
+            
+            // Update statistics
+            updateFilteredStatistics();
+        }
+
+        function filterDataByIndustry(data, industry) {
+            const filtered = JSON.parse(JSON.stringify(data));
+            
+            filtered.clusters = filtered.clusters.filter(cluster => 
+                cluster.industries.some(ind => ind.toLowerCase() === industry.toLowerCase())
+            );
+            
+            return filtered;
+        }
+
+        function filterDataByThreatActor(data, actor) {
+            const filtered = JSON.parse(JSON.stringify(data));
+            
+            filtered.clusters = filtered.clusters.filter(cluster => 
+                cluster.primaryThreatActor && 
+                cluster.primaryThreatActor.toLowerCase().includes(actor.toLowerCase())
+            );
+            
+            return filtered;
+        }
+
+        function updateFilteredStatistics() {
+            loadStatistics();
+            loadThreatActors();
+        }
+
+        // Map control functions
+        function resetMapView() {
+            if (globalMap) {
+                globalMap.setView([20, 0], 2);
+                
+                // Add a subtle animation
+                setTimeout(() => {
+                    globalMap.invalidateSize();
+                }, 100);
+            }
+        }
+
+        function zoomIn() {
+            if (globalMap) {
+                globalMap.zoomIn();
+            }
+        }
+
+        function zoomOut() {
+            if (globalMap) {
+                globalMap.zoomOut();
+            }
+        }
+
+        function toggleFullscreen() {
+            const mapContainer = document.querySelector('.map-container');
+            
+            if (!document.fullscreenElement) {
+                mapContainer.requestFullscreen().then(() => {
+                    setTimeout(() => {
+                        globalMap.invalidateSize();
+                    }, 100);
+                }).catch(err => {
+                    console.log('Fullscreen not supported:', err);
+                });
+            } else {
+                document.exitFullscreen().then(() => {
+                    setTimeout(() => {
+                        globalMap.invalidateSize();
+                    }, 100);
+                });
+            }
+        }
+
+        // Enhanced map interaction
+        function addMapInteractivity() {
+            if (!globalMap) return;
+            
+            // Add click handler for map exploration
+            globalMap.on('click', function(e) {
+                const lat = e.latlng.lat;
+                const lng = e.latlng.lng;
+                
+                // Find nearest incidents within reasonable distance
+                const nearbyIncidents = findNearbyIncidents(lat, lng, 1000); // 1000km radius
+                
+                if (nearbyIncidents.length > 0) {
+                    showIncidentDetails(nearbyIncidents, e.latlng);
+                }
+            });
+            
+            // Add double-click to zoom to location
+            globalMap.on('dblclick', function(e) {
+                globalMap.setView(e.latlng, Math.min(globalMap.getZoom() + 2, 10));
+            });
+        }
+
+        function findNearbyIncidents(lat, lng, radiusKm) {
+            if (!mapData || !mapData.clusters) return [];
+            
+            const nearby = [];
+            
+            mapData.clusters.forEach(cluster => {
+                const distance = calculateDistance(
+                    { lat: lat, lng: lng },
+                    cluster.center
+                );
+                
+                if (distance <= radiusKm) {
+                    nearby.push({
+                        cluster: cluster,
+                        distance: distance
+                    });
+                }
+            });
+            
+            return nearby.sort((a, b) => a.distance - b.distance);
+        }
+
+        function showIncidentDetails(incidents, latlng) {
+            const details = incidents.slice(0, 3).map(item => {
+                const cluster = item.cluster;
+                return `
+                    <div style="margin-bottom: 10px; padding: 5px; border-left: 3px solid ${getSeverityColor(cluster.severity)};">
+                        <strong>${cluster.primaryThreatActor || 'Unknown'}</strong><br>
+                        <small>${cluster.incidents.length} incidents in ${cluster.countries.join(', ')}</small><br>
+                        <small>Industries: ${cluster.industries.join(', ')}</small>
+                    </div>
+                `;
+            }).join('');
+            
+            const popup = L.popup()
+                .setLatLng(latlng)
+                .setContent(`
+                    <div style="color: black; max-width: 250px;">
+                        <h4>📍 Nearby Incidents</h4>
+                        ${details}
+                        ${incidents.length > 3 ? `<small>...and ${incidents.length - 3} more</small>` : ''}
+                    </div>
+                `)
+                .openOn(globalMap);
+        }
+
+        // NO SAMPLE DATA - All sample data functions removed
+
+        // Check if Leaflet is loaded
+        function checkLeafletLoaded() {
+            if (typeof L === 'undefined') {
+                console.error('❌ Leaflet library not loaded. Check internet connection.');
+                document.getElementById('global-map').innerHTML = `
+                    <div style="display: flex; justify-content: center; align-items: center; height: 100%; background: #1e3c72; color: white; flex-direction: column;">
+                        <h3>🌐 Network Issue</h3>
+                        <p>Unable to load mapping library from CDN.</p>
+                        <p><small>Please check your internet connection and refresh the page.</small></p>
+                        <button onclick="location.reload()" style="margin-top: 1rem; padding: 0.5rem 1rem; background: #FFD700; color: #000; border: none; border-radius: 4px; cursor: pointer;">Retry</button>
+                    </div>
+                `;
+                return false;
+            }
+            console.log('✅ Leaflet library loaded successfully');
+            return true;
+        }
+
+        // Initialize dashboard when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 DOM loaded, initializing dashboard...');
+            
+            // Wait a bit for external libraries to load
+            setTimeout(() => {
+                if (checkLeafletLoaded()) {
+                    initializeDashboard().then(() => {
+                        // Add map interactivity after initialization
+                        setTimeout(addMapInteractivity, 1000);
+                    }).catch(error => {
+                        console.error('❌ Dashboard initialization failed:', error);
+                    });
+                }
+            }, 500);
+        });
+    </script>
+</body>
+</html>
